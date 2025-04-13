@@ -1,4 +1,8 @@
 # website_proj_1
+The ultimate goal for this project is to create a portfolio website. Any projects I want to showcase to potential employers show be reachable from this app.
+
+
+# Flutter Info
 
 A new Flutter project.
 

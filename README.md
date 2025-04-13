@@ -1,4 +1,12 @@
 # website_proj_1
+The ultimate goal for this project is to create a portfolio website. Any projects I want to showcase to potential employers show be reachable from this app.
+
+My knowledge as of now comes from the tutorial Flutter gives you in Codelab.
+[Link Here](https://codelabs.developers.google.com/codelabs/flutter-codelab-first#8)
+
+After that, everything else implemented from my own research.
+
+# Flutter Info
 
 A new Flutter project.
 

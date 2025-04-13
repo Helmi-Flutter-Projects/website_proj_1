@@ -1,0 +1,106 @@
+import 'package:flutter/material.dart';
+import 'package:website_proj_1/pages/about_tabs/about_tab_bar.dart';
+import 'package:website_proj_1/pages/contact_tab.dart';
+import 'package:website_proj_1/pages/project_tabs/projects_tab_bar.dart';
+
+class MyHomePage extends StatelessWidget {
+  const MyHomePage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      theme: ThemeData(
+          useMaterial3: true,
+          colorScheme: ColorScheme.fromSeed(
+              seedColor: const Color.fromARGB(255, 25, 189, 218))),
+      home: const MyHomePageState(),
+    );
+  }
+}
+
+class MyHomePageState extends StatelessWidget {
+  const MyHomePageState({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return DefaultTabController(
+        initialIndex: 0,
+        length: 3,
+        child: Scaffold(
+          appBar: AppBar(
+            title: const Text("Helmi Hernandez - Portfolio"),
+            centerTitle: true,
+            bottom: const TabBar(tabs: <Widget>[
+              Tab(text: "About", icon: Icon(Icons.abc)),
+              Tab(
+                text: "Projects",
+                icon: Icon(Icons.home_filled),
+              ),
+              Tab(text: "Contact", icon: Icon(Icons.confirmation_num)),
+            ]),
+          ),
+          body: const TabBarView(children: <Widget>[
+            AboutTabBar(),
+            ProjectsTabBar(),
+            ContactTab(),
+          ]),
+        ));
+  }
+}
+
+class NestedTabBar extends StatefulWidget {
+  const NestedTabBar(this.outerTab, {super.key});
+
+  final String outerTab;
+
+  @override
+  State<NestedTabBar> createState() => _NestedTabBarState();
+}
+
+class _NestedTabBarState extends State<NestedTabBar>
+    with TickerProviderStateMixin {
+  late final TabController _tabController;
+
+  @override
+  void initState() {
+    super.initState();
+    _tabController = TabController(length: 2, vsync: this);
+  }
+
+  @override
+  void dispose() {
+    _tabController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: <Widget>[
+        TabBar.secondary(
+          controller: _tabController,
+          tabs: const <Widget>[
+            Tab(text: "Overview"),
+            Tab(text: "Specification")
+          ],
+        ),
+        Expanded(
+          child: TabBarView(
+            controller: _tabController,
+            children: <Widget>[
+              Card(
+                margin: const EdgeInsets.all(16.0),
+                child: Center(child: Text('${widget.outerTab}: Overview tab')),
+              ),
+              Card(
+                margin: const EdgeInsets.all(16.0),
+                child: Center(
+                    child: Text("${widget.outerTab}: Specifications tab")),
+              ),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}

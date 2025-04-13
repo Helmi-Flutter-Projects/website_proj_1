@@ -20,14 +20,12 @@ class ContactTab extends StatelessWidget {
           Text("Contact Info Here"),
           IconButton(
             icon: FaIcon(FontAwesomeIcons.linkedin),
-            // icon: Icon(Icons.link),
             onPressed: () async {
               await launchUrl(linkedInUri);
             },
           ),
           IconButton(
             icon: FaIcon(FontAwesomeIcons.github),
-            // icon: Icon(Icons.link),
             onPressed: () async {
               await launchUrl(githubUri);
             },

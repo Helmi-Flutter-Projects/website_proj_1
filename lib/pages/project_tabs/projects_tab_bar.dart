@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/about_tabs/background_tab.dart';
-import 'package:website_proj_1/pages/about_tabs/introduction_tab.dart';
 
 class ProjectsTabBar extends StatefulWidget {
   const ProjectsTabBar({super.key});

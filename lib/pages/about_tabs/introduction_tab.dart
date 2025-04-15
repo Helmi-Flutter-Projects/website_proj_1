@@ -9,11 +9,15 @@ class IntroductionTab extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Text("Hello World!"),
-          Text(
-              "My name is Helmi Hernandez. I'm a Computer Science major, currently attending Nova Southeastern University (NSU). Expected to graduate December 2027."),
           Text(
               "I created this web app with Flutter to showcase the projects I've made thus far."),
+          RichText(
+            text: TextSpan(
+              text:
+                  "My name is Helmi. I'm a Computer Science major, currently attending Nova Southeastern University (NSU). Expected to graduate December 2027.",
+            ),
+            softWrap: true,
+          ),
         ],
       ),
     );

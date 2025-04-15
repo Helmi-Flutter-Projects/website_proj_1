@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:website_proj_1/pages/project_tabs/renpy_project_tab.dart';
+import 'package:website_proj_1/pages/project_tabs/unity_controller_tab.dart';
 
 class ProjectsTabBar extends StatefulWidget {
   const ProjectsTabBar({super.key});
@@ -38,8 +40,8 @@ class _ProjectsTabBarState extends State<ProjectsTabBar>
           child: TabBarView(
             controller: _tabController,
             children: <Widget>[
-              Placeholder(),
-              Placeholder(),
+              UnityControllerTab(),
+              RenpyProjectTab(),
             ],
           ),
         ),

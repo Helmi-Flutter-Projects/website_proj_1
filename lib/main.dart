@@ -17,7 +17,8 @@ class MyApp extends StatelessWidget {
         title: 'Website Project 1',
         theme: ThemeData(
           useMaterial3: true,
-          colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 19, 111, 128)),
+          colorScheme: ColorScheme.fromSeed(
+              seedColor: const Color.fromARGB(255, 19, 111, 128)),
         ),
         home: MyHomePage(),
       ),
@@ -25,6 +26,4 @@ class MyApp extends StatelessWidget {
   }
 }
 
-class MyAppState extends ChangeNotifier {
-  
-}
+class MyAppState extends ChangeNotifier {}

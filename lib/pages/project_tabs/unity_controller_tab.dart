@@ -1,9 +1,17 @@
+// import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
-class UnityControllerTab extends StatelessWidget {
+class UnityControllerTab extends StatefulWidget {
   const UnityControllerTab({super.key});
+
+  @override
+  State<UnityControllerTab> createState() => _UnityControllerTabState();
+}
+
+class _UnityControllerTabState extends State<UnityControllerTab> {
+  bool isHovering = false;
 
   @override
   Widget build(BuildContext context) {
@@ -11,28 +19,68 @@ class UnityControllerTab extends StatelessWidget {
         scheme: 'https',
         host: 'play.unity.com',
         path: '/en/games/6aad59ab-da3d-49ff-a342-e0009a17262c/movproject1');
+    const colorList1 = [
+      Colors.lightBlueAccent,
+      Colors.white,
+    ];
+    const colorList2 = [
+      Colors.white,
+      Colors.greenAccent,
+    ];
+
+    void setHovering(var toSet, bool setBool) {
+      // ignore: avoid_print
+      print("Setting ${toSet.toString()} to $setBool");
+      if (setBool) {
+        toSet = true;
+      } else {
+        toSet = false;
+      }
+    }
 
     return Row(
       children: <Widget>[
         Expanded(
-          child: Container(
-            decoration: const BoxDecoration(
-                gradient: LinearGradient(colors: [
-              Colors.black,
-              Colors.white,
-            ])),
-            // color: Colors.blueAccent,
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Text("Here's a game controller I worked on!"),
-              ],
+          child: MouseRegion(
+            cursor: SystemMouseCursors.basic,
+            onEnter: (event) => {
+              setState(() {
+                isHovering = !isHovering;
+              })
+            },
+            onExit: (event) => {
+              setState(() {
+                isHovering = !isHovering;
+              })
+            },
+            child: AnimatedContainer(
+              duration: Duration(milliseconds: 300),
+              decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                colors: colorList1,
+                end: !isHovering ? Alignment(0.2, 0.2) : Alignment(0.8, 0.2),
+              )),
+              width: isHovering
+                  ? MediaQuery.sizeOf(context).width + 1000
+                  : MediaQuery.sizeOf(context).width,
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Text("Here's a game controller I worked on!"),
+                ],
+              ),
             ),
           ),
         ),
         Expanded(
           child: Container(
-            color: Colors.amberAccent,
+            decoration: const BoxDecoration(
+                gradient: LinearGradient(
+              colors: colorList2,
+              begin: Alignment(0.2, -0.2),
+              // end: Alignment(0.2, 0.2),
+              // transform: GradientRotation(pi / 6),
+            )),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [

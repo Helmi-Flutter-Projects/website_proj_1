@@ -28,16 +28,6 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
       Colors.greenAccent,
     ];
 
-    void setHovering(var toSet, bool setBool) {
-      // ignore: avoid_print
-      print("Setting ${toSet.toString()} to $setBool");
-      if (setBool) {
-        toSet = true;
-      } else {
-        toSet = false;
-      }
-    }
-
     return Row(
       children: <Widget>[
         Expanded(
@@ -54,14 +44,14 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
               })
             },
             child: AnimatedContainer(
-              duration: Duration(milliseconds: 300),
+              duration: Duration(milliseconds: 150),
               decoration: BoxDecoration(
                   gradient: LinearGradient(
                 colors: colorList1,
                 end: !isHovering ? Alignment(0.2, 0.2) : Alignment(0.8, 0.2),
               )),
               width: isHovering
-                  ? MediaQuery.sizeOf(context).width + 1000
+                  ? MediaQuery.sizeOf(context).width + 300
                   : MediaQuery.sizeOf(context).width,
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -98,3 +88,16 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
     );
   }
 }
+
+// class CustomAnimatedContainer extends AnimatedContainer {
+//   CustomAnimatedContainer({super.key, required super.duration});
+
+//   @override
+//   Duration duration(int num){
+//     duration.s
+//   }
+
+//   @override
+//   // TODO: implement duration
+//   Duration get duration => {super.duration};
+// }

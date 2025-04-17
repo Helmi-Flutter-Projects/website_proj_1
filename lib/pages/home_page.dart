@@ -3,26 +3,36 @@ import 'package:website_proj_1/pages/about_tabs/about_tab_bar.dart';
 import 'package:website_proj_1/pages/contact_tab.dart';
 import 'package:website_proj_1/pages/project_tabs/projects_tab_bar.dart';
 
-class MyHomePage extends StatelessWidget {
-  const MyHomePage({super.key});
+class MyHomePageState extends StatefulWidget {
+  const MyHomePageState({super.key});
 
-  @override
   Widget build(BuildContext context) {
     return MaterialApp(
       theme: ThemeData(
           useMaterial3: true,
           colorScheme: ColorScheme.fromSeed(
               seedColor: const Color.fromARGB(255, 25, 189, 218))),
+      darkTheme: ThemeData.dark(),
+      themeMode: ThemeMode.system,
       home: const MyHomePageState(),
     );
   }
-}
-
-class MyHomePageState extends StatelessWidget {
-  const MyHomePageState({super.key});
 
   @override
+  State<MyHomePageState> createState() => _MyHomePageStateState();
+}
+
+class _MyHomePageStateState extends State<MyHomePageState> {
+  @override
   Widget build(BuildContext context) {
+    ThemeMode _themeMode = ThemeMode.system;
+
+    void changeTheme(ThemeMode themeMode) {
+      setState(() {
+        _themeMode = themeMode;
+      });
+    }
+
     return DefaultTabController(
         initialIndex: 1,
         length: 3,
@@ -30,6 +40,14 @@ class MyHomePageState extends StatelessWidget {
           appBar: AppBar(
             title: const Text("Helmi Hernandez - Portfolio"),
             centerTitle: true,
+            actions: <Widget>[
+              ElevatedButton(
+                  onPressed: () => changeTheme(ThemeMode.light),
+                  child: Text("Light")),
+              ElevatedButton(
+                  onPressed: () => changeTheme(ThemeMode.dark),
+                  child: Text("Dark")),
+            ],
             bottom: const TabBar(tabs: <Widget>[
               Tab(text: "About", icon: Icon(Icons.abc)),
               Tab(

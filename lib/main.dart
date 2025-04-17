@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
           colorScheme: ColorScheme.fromSeed(
               seedColor: const Color.fromARGB(255, 19, 111, 128)),
         ),
-        home: MyHomePage(),
+        home: MyHomePageState(),
       ),
     );
   }

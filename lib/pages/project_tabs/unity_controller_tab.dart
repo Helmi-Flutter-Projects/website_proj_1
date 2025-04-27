@@ -11,7 +11,8 @@ class UnityControllerTab extends StatefulWidget {
 }
 
 class _UnityControllerTabState extends State<UnityControllerTab> {
-  bool isHovering = false;
+  bool isHoveringLeft = false;
+  bool isHoveringRight = false;
 
   @override
   Widget build(BuildContext context) {
@@ -35,12 +36,12 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
             cursor: SystemMouseCursors.basic,
             onEnter: (event) => {
               setState(() {
-                isHovering = !isHovering;
+                isHoveringLeft = !isHoveringLeft;
               })
             },
             onExit: (event) => {
               setState(() {
-                isHovering = !isHovering;
+                isHoveringLeft = !isHoveringLeft;
               })
             },
             child: AnimatedContainer(
@@ -48,39 +49,72 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
               decoration: BoxDecoration(
                   gradient: LinearGradient(
                 colors: colorList1,
-                end: !isHovering ? Alignment(0.2, 0.2) : Alignment(0.8, 0.2),
+                end:
+                    !isHoveringLeft ? Alignment(0.2, 0.2) : Alignment(0.8, 0.2),
               )),
-              width: isHovering
+              width: isHoveringLeft
                   ? MediaQuery.sizeOf(context).width + 300
                   : MediaQuery.sizeOf(context).width,
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Text("Here's a game controller I worked on!"),
+                  Text(
+                    """
+                    I have always been fascinated by the climbing in
+                    Spider-Man 2 for the PS2.
+
+                    So, because I have familiarity with the Unity engine,
+                    I made a prototype character controller.
+                    
+                    Honestly, it's pretty janky right now, but it's a passion project
+                    I work on when I have the time.
+                    """,
+                    textAlign: TextAlign.center,
+                  ),
                 ],
               ),
             ),
           ),
         ),
         Expanded(
-          child: Container(
-            decoration: const BoxDecoration(
-                gradient: LinearGradient(
-              colors: colorList2,
-              begin: Alignment(0.2, -0.2),
-              // end: Alignment(0.2, 0.2),
-              // transform: GradientRotation(pi / 6),
-            )),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                IconButton(
-                  icon: FaIcon(FontAwesomeIcons.android),
-                  onPressed: () async {
-                    await launchUrl(unityUri);
-                  },
-                ),
-              ],
+          child: MouseRegion(
+            cursor: SystemMouseCursors.basic,
+            onEnter: (event) => {
+              setState(() {
+                isHoveringRight = !isHoveringRight;
+              })
+            },
+            onExit: (event) => {
+              setState(() {
+                isHoveringRight = !isHoveringRight;
+              })
+            },
+            child: AnimatedContainer(
+              duration: Duration(milliseconds: 150),
+              decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                colors: colorList2,
+                begin: !isHoveringRight
+                    ? Alignment(0.2, -0.2)
+                    : Alignment(-0.2, -0.2),
+                // begin: Alignment(0.2, -0.2),
+                // end: Alignment(0.2, 0.2),
+                // transform: GradientRotation(pi / 6),
+              )),
+              width: isHoveringRight
+                  ? MediaQuery.sizeOf(context).width + 300
+                  : MediaQuery.sizeOf(context).width,
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  IconButton(
+                    icon: FaIcon(FontAwesomeIcons.unity),
+                    onPressed: () async {
+                      await launchUrl(unityUri);
+                    },
+                  ),
+                ],
+              ),
             ),
           ),
         ),

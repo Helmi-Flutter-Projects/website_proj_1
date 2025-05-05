@@ -9,7 +9,9 @@ class IntroductionTab extends StatelessWidget {
       decoration: BoxDecoration(
           image: DecorationImage(
               image: NetworkImage('https://picsum.photos/1920/1080'),
-              opacity: 0.5)),
+              opacity: 0.5,
+              fit: BoxFit.fill)),
+      padding: EdgeInsets.all(20),
       child: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

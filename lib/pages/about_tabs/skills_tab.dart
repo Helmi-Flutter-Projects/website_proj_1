@@ -13,7 +13,7 @@ class _SkillsTabState extends State<SkillsTab> {
   bool isHoveringRight = false;
 
   final List<Skill> skillList = [
-    Skill('python', 'assets/skills/python.png'),
+    Skill('Python', 'assets/skills/python.png'),
     Skill('Java', 'assets/skills/java.png'),
     Skill('C++', 'assets/skills/c-.png'),
     Skill('C#', 'assets/skills/c-sharp.png'),
@@ -64,25 +64,40 @@ class _SkillsTabState extends State<SkillsTab> {
                                 },
                             child: Stack(
                               alignment: Alignment(0, 2.75),
-                              // alignment: skillList[index].observed
-                              //     ? Alignment(0, 1.5)
-                              //     : Alignment(0, 2.75),
                               clipBehavior: Clip.antiAliasWithSaveLayer,
                               children: <Widget>[
                                 Image.asset(skillList[index].imagePath),
                                 AnimatedPositioned(
-                                  duration: Duration(milliseconds: 200),
+                                  curve: Curves.easeIn,
+                                  duration: Duration(milliseconds: 300),
                                   bottom:
                                       skillList[index].getObserved() ? 0 : -100,
                                   child: Container(
+                                    alignment: Alignment.center,
+                                    decoration: BoxDecoration(
+                                        gradient: LinearGradient(
+                                      colors: [
+                                        const Color.fromARGB(255, 80, 80, 80),
+                                        const Color.from(
+                                            alpha: 0, red: 1, green: 1, blue: 1)
+                                      ],
+                                      begin: Alignment(0, -1),
+                                      end: Alignment(0, 1),
+                                    )),
                                     height: 80,
                                     width: 300,
-                                    color: Colors.blue,
+                                    child: RichText(
+                                      text: TextSpan(
+                                          text: skillList[index].name,
+                                          style: TextStyle(
+                                              fontWeight: FontWeight.bold)),
+                                      textAlign: TextAlign.center,
+                                      textScaler: TextScaler.linear(2.0),
+                                    ),
                                   ),
                                 )
                               ],
                             )))));
-            // child: Image.asset(skillList[index].imagePath)))));
           },
         ),
       ),

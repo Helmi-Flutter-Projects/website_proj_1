@@ -16,3 +16,5 @@ After that, everything else implemented from my own research.
 [Wit.ai](https://wit.ai/)
 
 [Left off here](https://api.flutter.dev/flutter/painting/ImageProvider-class.html#:~:text=ImageProvider%20class%20abstract,e.g.%20the%20device%20pixel%20ratio.)
+
+[Flutter GridView.builder Video](https://www.youtube.com/watch?v=xfcKuJzFQWg&ab_channel=FlutterTeacher)

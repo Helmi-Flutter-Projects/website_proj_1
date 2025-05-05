@@ -17,7 +17,7 @@ class _AboutTabBarState extends State<AboutTabBar>
   @override
   void initState() {
     super.initState();
-    _tabController = TabController(length: 3, vsync: this, initialIndex: 1);
+    _tabController = TabController(length: 3, vsync: this, initialIndex: 2);
   }
 
   @override

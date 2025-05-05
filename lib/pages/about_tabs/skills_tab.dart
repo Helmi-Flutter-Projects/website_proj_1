@@ -23,6 +23,7 @@ class _SkillsTabState extends State<SkillsTab> {
     Skill('SQL', 'assets/skills/sql.png'),
     Skill('Unity', 'assets/skills/unity.png'),
     Skill('Visual Studio', 'assets/skills/visual-basic.png'),
+    Skill('Ren\'Py', 'assets/skills/renpy.png'),
   ];
 
   @override
@@ -40,7 +41,6 @@ class _SkillsTabState extends State<SkillsTab> {
           padding: const EdgeInsets.all(50),
           physics: BouncingScrollPhysics(),
           itemBuilder: (BuildContext context, int index) {
-            // return Image.asset(skillList[index].imagePath);
             return AnimationConfiguration.staggeredGrid(
                 position: index,
                 columnCount: 4,

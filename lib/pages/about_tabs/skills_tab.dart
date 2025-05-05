@@ -1,8 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 
-class SkillsTab extends StatelessWidget {
-  SkillsTab({super.key});
+class SkillsTab extends StatefulWidget {
+  const SkillsTab({super.key});
+
+  @override
+  State<SkillsTab> createState() => _SkillsTabState();
+}
+
+class _SkillsTabState extends State<SkillsTab> {
+  bool isHoveringLeft = false;
+  bool isHoveringRight = false;
 
   final List<Skill> skillList = [
     Skill('python', 'assets/skills/python.png'),
@@ -42,7 +50,39 @@ class SkillsTab extends StatelessWidget {
                     child: FadeInAnimation(
                         delay: Duration(milliseconds: 200),
                         duration: Duration(milliseconds: 500),
-                        child: Image.asset(skillList[index].imagePath))));
+                        child: MouseRegion(
+                            cursor: SystemMouseCursors.basic,
+                            onEnter: (event) => {
+                                  setState(() {
+                                    skillList[index].setObserved();
+                                  })
+                                },
+                            onExit: (event) => {
+                                  setState(() {
+                                    skillList[index].setObserved();
+                                  })
+                                },
+                            child: Stack(
+                              alignment: Alignment(0, 2.75),
+                              // alignment: skillList[index].observed
+                              //     ? Alignment(0, 1.5)
+                              //     : Alignment(0, 2.75),
+                              clipBehavior: Clip.antiAliasWithSaveLayer,
+                              children: <Widget>[
+                                Image.asset(skillList[index].imagePath),
+                                AnimatedPositioned(
+                                  duration: Duration(milliseconds: 200),
+                                  bottom:
+                                      skillList[index].getObserved() ? 0 : -100,
+                                  child: Container(
+                                    height: 80,
+                                    width: 300,
+                                    color: Colors.blue,
+                                  ),
+                                )
+                              ],
+                            )))));
+            // child: Image.asset(skillList[index].imagePath)))));
           },
         ),
       ),
@@ -53,6 +93,17 @@ class SkillsTab extends StatelessWidget {
 class Skill {
   final String name;
   final String imagePath;
+  late bool observed;
 
-  Skill(this.name, this.imagePath);
+  Skill(this.name, this.imagePath) {
+    observed = false;
+  }
+
+  bool getObserved() {
+    return observed;
+  }
+
+  void setObserved() {
+    observed = !observed;
+  }
 }

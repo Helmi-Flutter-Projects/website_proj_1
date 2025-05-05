@@ -58,6 +58,23 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
+                  RichText(
+                    text: TextSpan(
+                      text: "Custom Character Controller",
+                      style: TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                    textAlign: TextAlign.center,
+                    textScaler: TextScaler.linear(2.5),
+                  ),
+                  RichText(
+                    text: TextSpan(
+                      text:
+                          "Walk on Walls\nCamera Relative Movement\nVerlet Jumping\nState Machine System",
+                    ),
+                    // textAlign: TextAlign.center,
+                    textScaler: TextScaler.linear(1.3),
+                    textAlign: TextAlign.center,
+                  ),
                   Text(
                     """
                     I have always been fascinated by the climbing in
@@ -68,6 +85,8 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
                     
                     Honestly, it's pretty janky right now, but it's a passion project
                     I work on when I have the time.
+
+                    What I'm most proud of with this project is that I managed 
                     """,
                     textAlign: TextAlign.center,
                   ),
@@ -97,9 +116,6 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
                 begin: !isHoveringRight
                     ? Alignment(0.2, -0.2)
                     : Alignment(-0.2, -0.2),
-                // begin: Alignment(0.2, -0.2),
-                // end: Alignment(0.2, 0.2),
-                // transform: GradientRotation(pi / 6),
               )),
               width: isHoveringRight
                   ? MediaQuery.sizeOf(context).width + 300
@@ -109,6 +125,7 @@ class _UnityControllerTabState extends State<UnityControllerTab> {
                 children: [
                   IconButton(
                     icon: FaIcon(FontAwesomeIcons.unity),
+                    iconSize: 100.0,
                     onPressed: () async {
                       await launchUrl(unityUri);
                     },

@@ -9,10 +9,23 @@ class BackgroundTab extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Text(
-              "Served in the United States Marine Corps as a Jet Engine Mechanic."),
-          Text("Studied Game Dev and theatre at MDC."),
-          Text("Now I want to be a software developer to support my family."),
+          RichText(
+            text: TextSpan(
+              text: "Served in the Marine Corps\n2015-2020.",
+              children: <TextSpan>[
+                TextSpan(
+                    text:
+                        "\n\nStudied Game Development at Miami Dade College\n2020-2022."),
+                TextSpan(
+                  text:
+                      "\n\nAttending Nova Southeastern University (NSU).\n2025-Present\nExpected Graduation: Dec 2027",
+                ),
+              ],
+            ),
+            softWrap: true,
+            textAlign: TextAlign.center,
+            textScaler: TextScaler.linear(4.0),
+          ),
         ],
       ),
     );

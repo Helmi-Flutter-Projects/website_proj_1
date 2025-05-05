@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:website_proj_1/pages/about_tabs/background_tab.dart';
 import 'package:website_proj_1/pages/about_tabs/introduction_tab.dart';
+import 'package:website_proj_1/pages/about_tabs/skills_tab.dart';
 
 class AboutTabBar extends StatefulWidget {
   const AboutTabBar({super.key});
@@ -16,7 +17,7 @@ class _AboutTabBarState extends State<AboutTabBar>
   @override
   void initState() {
     super.initState();
-    _tabController = TabController(length: 2, vsync: this);
+    _tabController = TabController(length: 3, vsync: this);
   }
 
   @override
@@ -34,6 +35,7 @@ class _AboutTabBarState extends State<AboutTabBar>
           tabs: const <Widget>[
             Tab(text: "Introduction"),
             Tab(text: "Background"),
+            Tab(text: "Skills"),
           ],
         ),
         Expanded(
@@ -42,6 +44,7 @@ class _AboutTabBarState extends State<AboutTabBar>
             children: <Widget>[
               IntroductionTab(),
               BackgroundTab(),
+              SkillsTab(),
             ],
           ),
         ),

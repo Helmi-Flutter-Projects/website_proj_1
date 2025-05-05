@@ -34,7 +34,7 @@ class _MyHomePageStateState extends State<MyHomePageState> {
     }
 
     return DefaultTabController(
-        initialIndex: 1,
+        initialIndex: 0,
         length: 3,
         child: Scaffold(
           appBar: AppBar(

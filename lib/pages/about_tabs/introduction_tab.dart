@@ -5,20 +5,41 @@ class IntroductionTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Center(
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Text(
-              "I created this web app with Flutter to showcase the projects I've made thus far."),
-          RichText(
-            text: TextSpan(
-              text:
-                  "My name is Helmi. I'm a Computer Science major, currently attending Nova Southeastern University (NSU). Expected to graduate December 2027.",
+    return Container(
+      decoration: BoxDecoration(
+          image: DecorationImage(
+              image: NetworkImage('https://picsum.photos/1920/1080'),
+              opacity: 0.5)),
+      child: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            RichText(
+              text: TextSpan(
+                text: "Howdy! 🤠",
+                children: <TextSpan>[
+                  TextSpan(text: "\nMy name is "),
+                  TextSpan(
+                      text: "Helmi.",
+                      style: TextStyle(fontWeight: FontWeight.bold)),
+                  TextSpan(
+                    text: " (Pronounced \'",
+                  ),
+                  TextSpan(
+                      text: "hell - me",
+                      style: TextStyle(fontStyle: FontStyle.italic)),
+                  TextSpan(
+                    text:
+                        "\'). I'm a USMC veteran, currently attending Nova Southeastern University (NSU) as a Computer Science Major. Expected to graduate December 2027.",
+                  )
+                ],
+              ),
+              softWrap: true,
+              textAlign: TextAlign.center,
+              textScaler: TextScaler.linear(4.0),
             ),
-            softWrap: true,
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }

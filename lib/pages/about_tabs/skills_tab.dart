@@ -15,14 +15,15 @@ class _SkillsTabState extends State<SkillsTab> {
   final List<Skill> skillList = [
     Skill('Python', 'assets/skills/python.png'),
     Skill('Java', 'assets/skills/java.png'),
-    Skill('C++', 'assets/skills/c-.png'),
     Skill('C#', 'assets/skills/c-sharp.png'),
+    Skill('C++', 'assets/skills/c-.png'),
+    Skill('Git', 'assets/skills/git_icon.png'),
     Skill('HTML', 'assets/skills/html.png'),
     Skill('CSS', 'assets/skills/css.png'),
     Skill('PostgreSQL', 'assets/skills/postgre.png'),
-    Skill('SQL', 'assets/skills/sql.png'),
-    Skill('Unity', 'assets/skills/unity.png'),
+    Skill('SQL', 'assets/skills/sql_icon.png'),
     Skill('Visual Studio', 'assets/skills/visual-basic.png'),
+    Skill('Unity', 'assets/skills/unity.png'),
     Skill('Ren\'Py', 'assets/skills/renpy.png'),
   ];
 

@@ -5,18 +5,18 @@ class IntroductionTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: BoxDecoration(
-          image: DecorationImage(
-              image: NetworkImage('https://picsum.photos/1920/1080'),
-              opacity: 0.5,
-              fit: BoxFit.fill)),
-      padding: EdgeInsets.all(20),
-      child: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            RichText(
+    return Scaffold(
+      resizeToAvoidBottomInset: false,
+      body: Container(
+        decoration: BoxDecoration(
+            image: DecorationImage(
+                image: NetworkImage('https://picsum.photos/1920/1080'),
+                opacity: 0.5,
+                fit: BoxFit.fill)),
+        padding: EdgeInsets.all(20),
+        child: Center(
+          child: SingleChildScrollView(
+            child: RichText(
               text: TextSpan(
                 text: "Howdy! 🤠",
                 children: <TextSpan>[
@@ -40,7 +40,7 @@ class IntroductionTab extends StatelessWidget {
               textAlign: TextAlign.center,
               textScaler: TextScaler.linear(4.0),
             ),
-          ],
+          ),
         ),
       ),
     );

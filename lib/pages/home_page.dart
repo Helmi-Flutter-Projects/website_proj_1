@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/about_tabs/about_tab_bar.dart';
+import 'package:website_proj_1/pages/about_tabs/_about_tabbar.dart';
 import 'package:website_proj_1/pages/contact_tab.dart';
-import 'package:website_proj_1/pages/project_tabs/projects_tab_bar.dart';
+import 'package:website_proj_1/pages/project_tabs/_projects_tabbar.dart';
 
 class MyHomePageState extends StatefulWidget {
   const MyHomePageState({super.key});
@@ -47,6 +47,10 @@ class _MyHomePageStateState extends State<MyHomePageState> {
               ElevatedButton(
                   onPressed: () => changeTheme(ThemeMode.dark),
                   child: Text("Dark")),
+              ElevatedButton(
+                  // TODO: Write Resume button functionality
+                  onPressed: () => changeTheme(ThemeMode.dark),
+                  child: Text("Resume")),
             ],
             bottom: const TabBar(tabs: <Widget>[
               Tab(text: "About", icon: Icon(Icons.abc)),

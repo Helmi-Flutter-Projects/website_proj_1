@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/project_tabs/flutter_tab.dart';
-import 'package:website_proj_1/pages/project_tabs/renpy_project_tab.dart';
-import 'package:website_proj_1/pages/project_tabs/unity_controller_tab.dart';
+import 'package:website_proj_1/pages/old_pages/project_tabs/flutter_tab.dart';
+import 'package:website_proj_1/pages/old_pages/project_tabs/renpy_project_tab.dart';
+import 'package:website_proj_1/pages/old_pages/project_tabs/unity_controller_tab.dart';
 
 class ProjectsTabBar extends StatefulWidget {
   const ProjectsTabBar({super.key});

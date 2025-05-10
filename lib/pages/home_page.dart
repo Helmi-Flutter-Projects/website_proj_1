@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/about_tabs/_about_tabbar.dart';
+import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
+import 'package:website_proj_1/pages/old_pages/about_tabs/_about_tabbar.dart';
+import 'package:website_proj_1/pages/old_pages/about_tabs/background_tab.dart';
+import 'package:website_proj_1/pages/old_pages/about_tabs/introduction_tab.dart';
+import 'package:website_proj_1/pages/old_pages/about_tabs/skills_tab.dart';
 import 'package:website_proj_1/pages/contact_tab.dart';
-import 'package:website_proj_1/pages/project_tabs/_projects_tabbar.dart';
+import 'package:website_proj_1/pages/old_pages/project_tabs/_projects_tabbar.dart';
 
 class MyHomePageState extends StatefulWidget {
   const MyHomePageState({super.key});
@@ -23,106 +27,100 @@ class MyHomePageState extends StatefulWidget {
 }
 
 class _MyHomePageStateState extends State<MyHomePageState> {
+  // navbarKeys will be for navbar butttons going to
+  // sections of this page, not external links.
+  final List<GlobalKey> navbarKeys = List.generate(3, (index) => GlobalKey());
+
+  bool isHoveringLeft = false;
+  bool isHoveringRight = false;
+
+  // final List<Skill> skillList = [
+  //   Skill('Python', 'assets/skills/python.png'),
+  //   Skill('Java', 'assets/skills/java.png'),
+  //   Skill('C#', 'assets/skills/c-sharp.png'),
+  //   Skill('C++', 'assets/skills/c-.png'),
+  //   Skill('Git', 'assets/skills/git_icon.png'),
+  //   Skill('HTML', 'assets/skills/html.png'),
+  //   Skill('CSS', 'assets/skills/css.png'),
+  //   Skill('PostgreSQL', 'assets/skills/postgre.png'),
+  //   Skill('SQL', 'assets/skills/sql_icon.png'),
+  //   Skill('Visual Studio', 'assets/skills/visual-basic.png'),
+  //   Skill('Unity', 'assets/skills/unity.png'),
+  //   Skill('Ren\'Py', 'assets/skills/renpy.png'),
+  // ];
+
+  var skillList = [
+    ['Python', 'assets/skills/python.png'],
+    ['Java', 'assets/skills/java.png'],
+    ['C#', 'assets/skills/c-sharp.png'],
+    ['C++', 'assets/skills/c-.png'],
+    ['Git', 'assets/skills/git_icon.png'],
+    ['HTML', 'assets/skills/html.png'],
+    ['CSS', 'assets/skills/css.png'],
+    ['PostgreSQL', 'assets/skills/postgre.png'],
+    ['SQL', 'assets/skills/sql_icon.png'],
+    ['Visual Studio', 'assets/skills/visual-basic.png'],
+    ['Unity', 'assets/skills/unity.png'],
+    ['Ren\'Py', 'assets/skills/renpy.png'],
+  ];
+
+  // Widget _builtItem(BuildContext context, int index, Animation<double> animation){
+  //   return Widget(Skill());
+  // }
+
   @override
   Widget build(BuildContext context) {
-    ThemeMode _themeMode = ThemeMode.system;
-
-    void changeTheme(ThemeMode themeMode) {
-      setState(() {
-        _themeMode = themeMode;
-      });
-    }
-
     return DefaultTabController(
-        initialIndex: 0,
-        length: 3,
-        child: Scaffold(
-          appBar: AppBar(
-            title: const Text("Helmi Hernandez - Portfolio"),
-            centerTitle: true,
-            actions: <Widget>[
-              ElevatedButton(
-                  onPressed: () => changeTheme(ThemeMode.light),
-                  child: Text("Light")),
-              ElevatedButton(
-                  onPressed: () => changeTheme(ThemeMode.dark),
-                  child: Text("Dark")),
-              ElevatedButton(
-                  // TODO: Write Resume button functionality
-                  onPressed: () => changeTheme(ThemeMode.dark),
-                  child: Text("Resume")),
-            ],
-            bottom: const TabBar(tabs: <Widget>[
-              Tab(text: "About", icon: Icon(Icons.abc)),
+      length: 3,
+      child: Scaffold(
+          body: CustomScrollView(
+        slivers: <Widget>[
+          SliverAppBar(
+            iconTheme: IconThemeData(
+              color: Colors.black,
+            ),
+            pinned: true,
+            expandedHeight: 250,
+            toolbarHeight: 100,
+            flexibleSpace: FlexibleSpaceBar(
+              title: Center(child: Text("Helmi Hernandez - Portfolio")),
+            ),
+            bottom: TabBar(tabs: <Widget>[
               Tab(
-                text: "Projects",
-                icon: Icon(Icons.home_filled),
+                text: "Tab 1",
               ),
-              Tab(text: "Contact", icon: Icon(Icons.confirmation_num)),
+              Tab(
+                text: "Tab 2",
+              ),
+              Tab(
+                text: "Tab 3",
+              ),
             ]),
           ),
-          body: const TabBarView(children: <Widget>[
-            AboutTabBar(),
-            ProjectsTabBar(),
-            ContactTab(),
-          ]),
-        ));
-  }
-}
-
-class NestedTabBar extends StatefulWidget {
-  const NestedTabBar(this.outerTab, {super.key});
-
-  final String outerTab;
-
-  @override
-  State<NestedTabBar> createState() => _NestedTabBarState();
-}
-
-class _NestedTabBarState extends State<NestedTabBar>
-    with TickerProviderStateMixin {
-  late final TabController _tabController;
-
-  @override
-  void initState() {
-    super.initState();
-    _tabController = TabController(length: 2, vsync: this);
-  }
-
-  @override
-  void dispose() {
-    _tabController.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      children: <Widget>[
-        TabBar.secondary(
-          controller: _tabController,
-          tabs: const <Widget>[
-            Tab(text: "Overview"),
-            Tab(text: "Specification")
-          ],
-        ),
-        Expanded(
-          child: TabBarView(
-            controller: _tabController,
-            children: <Widget>[
-              Card(
-                margin: const EdgeInsets.all(16.0),
-                child: Center(child: Text('${widget.outerTab}: Overview tab')),
-              ),
-              Card(
-                margin: const EdgeInsets.all(16.0),
-                child: Center(
-                    child: Text("${widget.outerTab}: Specifications tab")),
-              ),
-            ],
+          SliverToBoxAdapter(
+            child: IntroductionTab(),
           ),
-        ),
-      ],
+          SliverToBoxAdapter(
+            child: BackgroundTab(),
+          ),
+          SliverToBoxAdapter(
+            child: SkillsTab(),
+          ),
+          // SliverAnimatedGrid(
+          //     gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+          //       childAspectRatio: 1,
+          //       crossAxisCount: 4,
+          //       crossAxisSpacing: 50,
+          //       mainAxisSpacing: 50,
+          //     ),
+          //     itemBuilder: AnimatedItemBuilder(context, index, ),
+          // ),
+          SliverFillRemaining(),
+        ],
+      )),
     );
   }
 }
+
+typedef AnimatedItemBuilder = Widget Function(
+    BuildContext context, int index, Animation<double> animation);

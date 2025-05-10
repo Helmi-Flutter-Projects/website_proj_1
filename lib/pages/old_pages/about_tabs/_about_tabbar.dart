@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/about_tabs/background_tab.dart';
-import 'package:website_proj_1/pages/about_tabs/introduction_tab.dart';
-import 'package:website_proj_1/pages/about_tabs/skills_tab.dart';
+import 'package:website_proj_1/pages/old_pages/about_tabs/background_tab.dart';
+import 'package:website_proj_1/pages/old_pages/about_tabs/introduction_tab.dart';
+import 'package:website_proj_1/pages/old_pages/about_tabs/skills_tab.dart';
 
 class AboutTabBar extends StatefulWidget {
   const AboutTabBar({super.key});

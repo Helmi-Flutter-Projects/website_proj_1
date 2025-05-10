@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'pages/home_page.dart';
+import 'package:website_proj_1/pages/home_page.dart';
 import 'package:provider/provider.dart';
 
 void main() {

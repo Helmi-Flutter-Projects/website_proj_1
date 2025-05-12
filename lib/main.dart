@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'pages/home_page.dart';
+import 'package:website_proj_1/pages/home_page.dart';
 import 'package:provider/provider.dart';
 
 void main() {
@@ -17,14 +17,13 @@ class MyApp extends StatelessWidget {
         title: 'Website Project 1',
         theme: ThemeData(
           useMaterial3: true,
-          colorScheme: ColorScheme.fromSeed(seedColor: const Color.fromARGB(255, 19, 111, 128)),
+          colorScheme: ColorScheme.fromSeed(
+              seedColor: const Color.fromARGB(255, 19, 111, 128)),
         ),
-        home: MyHomePage(),
+        home: MyHomePageState(),
       ),
     );
   }
 }
 
-class MyAppState extends ChangeNotifier {
-  
-}
+class MyAppState extends ChangeNotifier {}

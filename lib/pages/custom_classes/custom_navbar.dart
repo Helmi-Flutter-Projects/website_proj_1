@@ -15,7 +15,7 @@ class CustomNavBar extends StatelessWidget implements PreferredSizeWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < 4; i++)
           Expanded(
             child: TextButton(
                 onPressed: () {

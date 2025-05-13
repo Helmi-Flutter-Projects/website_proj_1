@@ -1,44 +1,46 @@
-import 'package:flutter/material.dart';
-
-class CustomCard extends StatefulWidget {
+class CustomCard {
   final String name;
+  final String description;
+  // final String imgPath;
+  late bool observed;
 
-  const CustomCard({super.key, required this.name});
-
-  @override
-  State<CustomCard> createState() => _CustomCardState();
-}
-
-class _CustomCardState extends State<CustomCard> {
-  late bool observed = false;
+  // CustomCard(this.name, this.imgPath) {
+  CustomCard(this.name, this.description) {
+    observed = false;
+  }
 
   bool getObserved() {
     return observed;
   }
 
+  String getName() {
+    return name;
+  }
+
+  String getDescription() {
+    return description;
+  }
+
+  // String getImgPath() {
+  //   return imgPath;
+  // }
+
   void setObserved() {
     observed = !observed;
   }
-
-  @override
-  Widget build(BuildContext context) {
-    return Row();
-  }
 }
 
-// class CustomCard {
-//   final String name;
-//   late bool observed;
-
-//   CustomCard(this.name) {
-//     observed = false;
-//   }
-
-//   bool getObserved() {
-//     return observed;
-//   }
-
-//   void setObserved() {
-//     observed = !observed;
-//   }
-// }
+final List<CustomCard> projectList = [
+  CustomCard(
+    'Flutter Website',
+    "This website! Made the entire thing using Flutter and Dart.",
+  ),
+  CustomCard(
+    'Unity - Custom Character Controller',
+    "A custom character controller made using the Unity engine. It implements a state machine, verlet integration, and walking on surfaces.",
+  ),
+  CustomCard(
+    'Ren\'Py Games',
+    "Some games I made using the Ren'Py game engine, which focuses on creating visual novels.",
+  ),
+];

@@ -22,6 +22,8 @@ class _SkillsTabState extends State<SkillsTab> {
     Skill('Visual Studio', 'assets/skills/visual-basic.png'),
     Skill('Unity', 'assets/skills/unity.png'),
     Skill('Ren\'Py', 'assets/skills/renpy.png'),
+    Skill('Flutter', 'assets/skills/flutter.png'),
+    Skill('Dart', 'assets/skills/dart.png'),
   ];
 
   @override

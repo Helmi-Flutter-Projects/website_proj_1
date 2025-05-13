@@ -32,7 +32,7 @@ class CustomCard {
 
 final List<CustomCard> projectList = [
   CustomCard(
-    'Flutter Website',
+    'Flutter/Dart - Frontend Development',
     "This website! Made the entire thing using Flutter and Dart.",
   ),
   CustomCard(

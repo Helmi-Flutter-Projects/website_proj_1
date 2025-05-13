@@ -28,7 +28,7 @@ class _ProjectsTabState extends State<ProjectsTab> {
           // The widget below is necessary to remove overlay when clicking off it.
           Positioned.fill(
               child: GestureDetector(
-            onTap: _removeOverlay,
+            onTap: (_removeOverlay),
             child: Container(
               color: Colors.transparent,
             ),

@@ -12,16 +12,23 @@ class CustomNavBar extends StatelessWidget implements PreferredSizeWidget {
 
   @override
   Widget build(BuildContext context) {
+    var tabName = [
+      "Introduction",
+      "Background",
+      "Skills",
+      "Projects",
+    ];
+
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        for (int i = 0; i < 4; i++)
+        for (int index = 0; index < 4; index++)
           Expanded(
             child: TextButton(
                 onPressed: () {
-                  onNavMenuTap(i);
+                  onNavMenuTap(index);
                 },
-                child: Text("Tab ${i + 1}")),
+                child: Text(tabName[index])),
           ),
       ],
     );

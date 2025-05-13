@@ -48,15 +48,15 @@ class _MyHomePageStateState extends State<MyHomePageState> {
           },
         ),
       ),
-      // IntroductionTab(
-      //   key: navbarKeys[0],
-      // ),
-      // BackgroundTab(
-      //   key: navbarKeys[1],
-      // ),
-      // SkillsTab(
-      //   key: navbarKeys[2],
-      // ),
+      IntroductionTab(
+        key: navbarKeys[0],
+      ),
+      BackgroundTab(
+        key: navbarKeys[1],
+      ),
+      SkillsTab(
+        key: navbarKeys[2],
+      ),
       ProjectsTab(
         key: navbarKeys[3],
       ),

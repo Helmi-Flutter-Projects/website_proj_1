@@ -1,11 +1,15 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
+import 'package:website_proj_1/pages/custom_classes/custom_colors.dart';
+
 class CustomCard {
   final String name;
   final String description;
-  // final String imgPath;
+  final AssetImage assetImage;
+  final BoxDecoration boxDecoration;
   late bool observed;
 
-  // CustomCard(this.name, this.imgPath) {
-  CustomCard(this.name, this.description) {
+  CustomCard(this.name, this.description, this.assetImage, this.boxDecoration) {
     observed = false;
   }
 
@@ -17,13 +21,17 @@ class CustomCard {
     return name;
   }
 
+  AssetImage getAssetImage() {
+    return assetImage;
+  }
+
   String getDescription() {
     return description;
   }
 
-  // String getImgPath() {
-  //   return imgPath;
-  // }
+  BoxDecoration getBoxDecoration() {
+    return boxDecoration;
+  }
 
   void setObserved() {
     observed = !observed;
@@ -32,15 +40,53 @@ class CustomCard {
 
 final List<CustomCard> projectList = [
   CustomCard(
-    'Flutter/Dart - Frontend Development',
-    "This website! Made the entire thing using Flutter and Dart.",
+    'Flutter/Dart - Web Development',
+    "This website! I made it website not only to showcase work, but also to learn how to use Flutter and Dart.",
+    AssetImage('assets/backgrounds/turquoise_1.jpg'),
+    BoxDecoration(
+      borderRadius: BorderRadius.all(Radius.circular(12)),
+      gradient: LinearGradient(
+        colors: <Color>[
+          CustomColors(alpha: 150).getFlutter_1(),
+          CustomColors(alpha: 150).getFlutter_2(),
+          CustomColors(alpha: 150).getFlutter_3(),
+        ],
+        begin: Alignment.topLeft,
+        // end: Alignment(-0.6, 0.0),
+        end: Alignment.bottomRight,
+        // tileMode: TileMode.repeated,
+        stops: [0.0, 0.2, 0.8],
+      ),
+    ),
   ),
   CustomCard(
-    'Unity - Custom Character Controller',
-    "A custom character controller made using the Unity engine. It implements a state machine, verlet integration, and walking on surfaces.",
+    'Unity Projects',
+    "A custom character controller made using the Unity game engine. It implements a state machine, verlet integration, and walking on surfaces.",
+    AssetImage('assets/backgrounds/blue_1.jpg'),
+    BoxDecoration(
+        borderRadius: BorderRadius.all(Radius.circular(12)),
+        image: DecorationImage(
+          alignment: Alignment(0.0, -0.6),
+          image: AssetImage('assets/backgrounds/unity_pic_1.png'),
+          fit: BoxFit.fitWidth,
+          opacity: 0.5,
+        )),
   ),
   CustomCard(
     'Ren\'Py Games',
     "Some games I made using the Ren'Py game engine, which focuses on creating visual novels.",
+    AssetImage('assets/backgrounds/turquoise_1.jpg'),
+    BoxDecoration(
+      borderRadius: BorderRadius.all(Radius.circular(12)),
+      gradient: LinearGradient(
+        colors: <Color>[
+          CustomColors(alpha: 150).getRenpy_1(),
+          CustomColors(alpha: 150).getRenpy_2(),
+          CustomColors(alpha: 150).getRenpy_3(),
+        ],
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+      ),
+    ),
   ),
 ];

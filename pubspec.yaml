@@ -1,7 +1,7 @@
 name: website_proj_1
 description: A new Flutter project.
 
-publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
 version: 0.0.1+1
 
@@ -28,4 +28,6 @@ flutter:
   uses-material-design: true
 
   assets:
-  - assets/skills/
+    - assets/backgrounds/
+    - assets/skills/
+    - assets/downloadables/hdh_resume.pdf

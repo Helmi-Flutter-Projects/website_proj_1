@@ -29,7 +29,7 @@ class MyHomePageState extends StatefulWidget {
 class _MyHomePageStateState extends State<MyHomePageState> {
   // navbarKeys will be for navbar butttons going to
   // sections of this page, not external links.
-  final List<GlobalKey> navbarKeys = List.generate(4, (index) => GlobalKey());
+  final List<GlobalKey> navbarKeys = List.generate(1, (index) => GlobalKey());
 
   @override
   Widget build(BuildContext context) {
@@ -48,18 +48,21 @@ class _MyHomePageStateState extends State<MyHomePageState> {
           },
         ),
       ),
-      IntroductionTab(
+      ProjectsTab(
         key: navbarKeys[0],
       ),
-      BackgroundTab(
-        key: navbarKeys[1],
-      ),
-      SkillsTab(
-        key: navbarKeys[2],
-      ),
-      ProjectsTab(
-        key: navbarKeys[3],
-      ),
+      // IntroductionTab(
+      //   key: navbarKeys[0],
+      // ),
+      // BackgroundTab(
+      //   key: navbarKeys[1],
+      // ),
+      // SkillsTab(
+      //   key: navbarKeys[2],
+      // ),
+      // ProjectsTab(
+      //   key: navbarKeys[3],
+      // ),
       SliverFillRemaining(),
     ]));
   }

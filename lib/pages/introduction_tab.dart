@@ -16,37 +16,53 @@ class IntroductionTab extends StatelessWidget {
     final b = (primaryColor.b * 255).round();
 
     return SliverToBoxAdapter(
-      child: Container(
-        decoration: BoxDecoration(
-          color: Color.fromARGB(100, r, g, b),
-        ),
-        padding: EdgeInsets.fromLTRB(hPadding, vPadding, hPadding, vPadding),
-        child: Center(
-          child: Column(
-            children: [
-              RichText(
-                text: TextSpan(
-                    text: "Helmi Hernandez",
-                    style: TextStyle(fontWeight: FontWeight.bold)),
-                textScaler: TextScaler.linear(6.0),
-              ),
-              RichText(
-                text: TextSpan(
-                  text: "\n• Computer Science Undergrad",
-                  children: <TextSpan>[
-                    TextSpan(
-                      text: "\n• VR/AR Developer",
-                    ),
-                    TextSpan(
-                      text: "\n• USMC veteran",
-                    )
-                  ],
+      // ShaderMask is to add LinearGradient to the Container.
+      child: ShaderMask(
+        blendMode: BlendMode.dstIn,
+        shaderCallback: (bounds) {
+          return LinearGradient(
+            begin: Alignment(0.0, 0.7),
+            end: Alignment.bottomCenter,
+            colors: <Color>[Colors.black, Colors.transparent],
+          ).createShader(bounds);
+        },
+        child: Container(
+          decoration: BoxDecoration(
+            // color: Color.fromARGB(100, r, g, b),
+            image: const DecorationImage(
+                image: AssetImage('assets/backgrounds/turquoise_1.jpg'),
+                fit: BoxFit.fill),
+          ),
+          padding: EdgeInsets.fromLTRB(hPadding, vPadding, hPadding, vPadding),
+          child: Center(
+            child: Column(
+              children: [
+                SelectableText.rich(
+                  TextSpan(
+                      text: "Helmi Hernandez",
+                      style: TextStyle(fontWeight: FontWeight.bold)),
+                  textScaler: TextScaler.linear(6.0),
                 ),
-                softWrap: true,
-                textAlign: TextAlign.left,
-                textScaler: TextScaler.linear(3.0),
-              ),
-            ],
+                SelectableText.rich(
+                  TextSpan(
+                    text: "\n• Computer Science Undergrad",
+                    children: <TextSpan>[
+                      TextSpan(
+                        text: "\n• VR/AR Developer",
+                      ),
+                      TextSpan(
+                        text: "\n• USMC veteran",
+                      )
+                    ],
+                  ),
+                  textAlign: TextAlign.left,
+                  textScaler: TextScaler.linear(3.0),
+                  // contextMenuBuilder: (context, editableTextState){
+
+                  // },
+                ),
+              ],
+            ),
           ),
         ),
       ),

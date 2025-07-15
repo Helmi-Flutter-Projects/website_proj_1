@@ -22,6 +22,7 @@ class _ProjectsTabState extends State<ProjectsTab> {
   }
 
   OverlayEntry _createOverlayEntry(BuildContext context, int index) {
+    // Properties of the pages that appear when clicking on the project button.
     return OverlayEntry(builder: (context) {
       return Stack(
         children: <Widget>[
@@ -53,19 +54,7 @@ class _ProjectsTabState extends State<ProjectsTab> {
                           flex: 1,
                           child: Container(
                             alignment: Alignment.center,
-                            decoration: BoxDecoration(
-                                borderRadius: BorderRadius.only(
-                                  topLeft: Radius.circular(12.0),
-                                  topRight: Radius.circular(12.0),
-                                  bottomLeft: Radius.zero,
-                                  bottomRight: Radius.zero,
-                                ),
-                                image: DecorationImage(
-                                  image: NetworkImage(
-                                      "https://picsum.photos/1920/1080"),
-                                  fit: BoxFit.fill,
-                                  opacity: 0.5,
-                                )),
+                            decoration: projectList[index].getBoxDecoration(),
                             child: RichText(
                               text:
                                   TextSpan(text: projectList[index].getName()),
@@ -98,6 +87,7 @@ class _ProjectsTabState extends State<ProjectsTab> {
     });
   }
 
+  // Properties of the project buttons.
   @override
   Widget build(BuildContext context) {
     final primaryColor = Theme.of(context).colorScheme.primary;
@@ -109,7 +99,7 @@ class _ProjectsTabState extends State<ProjectsTab> {
         delegate: SliverChildBuilderDelegate(childCount: projectList.length,
             (BuildContext context, int index) {
       return Padding(
-        padding: EdgeInsets.fromLTRB(0, 15, 0, 15),
+        padding: EdgeInsets.all(15),
         child: GestureDetector(
           onTap: () {
             if (overlayEntry == null) {
@@ -137,13 +127,7 @@ class _ProjectsTabState extends State<ProjectsTab> {
                 child: AnimatedContainer(
                   alignment: Alignment.center,
                   duration: Duration(milliseconds: 250),
-                  decoration: BoxDecoration(
-                      borderRadius: BorderRadius.all(Radius.circular(12)),
-                      image: DecorationImage(
-                        image: NetworkImage("https://picsum.photos/1920/1080"),
-                        fit: BoxFit.fill,
-                        opacity: 0.5,
-                      )),
+                  decoration: projectList[index].getBoxDecoration(),
                   foregroundDecoration: BoxDecoration(
                     borderRadius: BorderRadius.all(Radius.circular(12)),
                     color: projectList[index].getObserved()

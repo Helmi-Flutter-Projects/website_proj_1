@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/custom_classes/custom_card.dart';
+import 'package:website_proj_1/pages/custom_classes/project_card.dart';
 
 class ProjectsTab extends StatefulWidget {
   const ProjectsTab({super.key});
@@ -45,7 +45,7 @@ class _ProjectsTabState extends State<ProjectsTab> {
                   duration: Duration(milliseconds: 250),
                   child: Container(
                     decoration: BoxDecoration(
-                        color: Colors.grey,
+                        color: const Color.fromARGB(255, 218, 218, 218),
                         borderRadius: BorderRadius.all(Radius.circular(12.0))),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.center,

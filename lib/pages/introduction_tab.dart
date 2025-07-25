@@ -45,17 +45,10 @@ class IntroductionTab extends StatelessWidget {
                 ),
                 SelectableText.rich(
                   TextSpan(
-                    text: "\n• Computer Science Undergrad",
-                    children: <TextSpan>[
-                      TextSpan(
-                        text: "\n• VR/AR Developer",
-                      ),
-                      TextSpan(
-                        text: "\n• USMC veteran",
-                      )
-                    ],
+                    text:
+                        "\nI am currently a computer science student at Nova Southeastern University (NSU) and USMC veteran.",
                   ),
-                  textAlign: TextAlign.left,
+                  textAlign: TextAlign.center,
                   textScaler: TextScaler.linear(3.0),
                   // contextMenuBuilder: (context, editableTextState){
 

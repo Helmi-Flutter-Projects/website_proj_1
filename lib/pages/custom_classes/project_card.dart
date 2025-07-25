@@ -2,14 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:website_proj_1/pages/custom_classes/custom_colors.dart';
 
-class CustomCard {
+class ProjectCard {
   final String name;
   final String description;
   final AssetImage assetImage;
   final BoxDecoration boxDecoration;
   late bool observed;
 
-  CustomCard(this.name, this.description, this.assetImage, this.boxDecoration) {
+  ProjectCard(
+      this.name, this.description, this.assetImage, this.boxDecoration) {
     observed = false;
   }
 
@@ -38,8 +39,8 @@ class CustomCard {
   }
 }
 
-final List<CustomCard> projectList = [
-  CustomCard(
+final List<ProjectCard> projectList = [
+  ProjectCard(
     'Flutter/Dart - Web Development',
     "This website! I made it website not only to showcase work, but also to learn how to use Flutter and Dart.",
     AssetImage('assets/backgrounds/turquoise_1.jpg'),
@@ -59,7 +60,7 @@ final List<CustomCard> projectList = [
       ),
     ),
   ),
-  CustomCard(
+  ProjectCard(
     'Unity Projects',
     "A custom character controller made using the Unity game engine. It implements a state machine, verlet integration, and walking on surfaces.",
     AssetImage('assets/backgrounds/blue_1.jpg'),
@@ -72,7 +73,7 @@ final List<CustomCard> projectList = [
           opacity: 0.5,
         )),
   ),
-  CustomCard(
+  ProjectCard(
     'Ren\'Py Games',
     "Some games I made using the Ren'Py game engine, which focuses on creating visual novels.",
     AssetImage('assets/backgrounds/turquoise_1.jpg'),

@@ -17,12 +17,13 @@ class CustomNavBar extends StatelessWidget implements PreferredSizeWidget {
       "Background",
       "Skills",
       "Projects",
+      "Contacts",
     ];
 
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        for (int index = 0; index < 4; index++)
+        for (int index = 0; index < 5; index++)
           Expanded(
             child: TextButton(
                 onPressed: () {

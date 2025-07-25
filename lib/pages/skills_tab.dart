@@ -9,9 +9,6 @@ class SkillsTab extends StatefulWidget {
 }
 
 class _SkillsTabState extends State<SkillsTab> {
-  bool isHoveringLeft = false;
-  bool isHoveringRight = false;
-
   final List<Skill> skillList = [
     Skill('Python', 'assets/skills/python.png'),
     Skill('Java', 'assets/skills/java.png'),
@@ -25,6 +22,8 @@ class _SkillsTabState extends State<SkillsTab> {
     Skill('Visual Studio', 'assets/skills/visual-basic.png'),
     Skill('Unity', 'assets/skills/unity.png'),
     Skill('Ren\'Py', 'assets/skills/renpy.png'),
+    Skill('Flutter', 'assets/skills/flutter.png'),
+    Skill('Dart', 'assets/skills/dart.png'),
   ];
 
   @override
@@ -105,71 +104,6 @@ class _SkillsTabState extends State<SkillsTab> {
     );
   }
 }
-// itemCount: skillList.length,
-// padding: const EdgeInsets.all(50),
-// physics: BouncingScrollPhysics(),
-// itemBuilder: (BuildContext context, int index) {
-//   return AnimationConfiguration.staggeredGrid(
-//       position: index,
-//       columnCount: 4,
-//       child: SlideAnimation(
-//           delay: Duration(milliseconds: 200),
-//           duration: Duration(milliseconds: 500),
-//           child: FadeInAnimation(
-//               delay: Duration(milliseconds: 200),
-//               duration: Duration(milliseconds: 500),
-//               child: MouseRegion(
-//                   cursor: SystemMouseCursors.basic,
-//                   onEnter: (event) => {
-//                         setState(() {
-//                           skillList[index].setObserved();
-//                         })
-//                       },
-//                   onExit: (event) => {
-//                         setState(() {
-//                           skillList[index].setObserved();
-//                         })
-//                       },
-//                   child: Stack(
-//                     alignment: Alignment(0, 2.75),
-//                     clipBehavior: Clip.antiAliasWithSaveLayer,
-//                     children: <Widget>[
-//                       Image.asset(skillList[index].imagePath),
-//                       AnimatedPositioned(
-//                         curve: Curves.easeIn,
-//                         duration: Duration(milliseconds: 300),
-//                         bottom:
-//                             skillList[index].getObserved() ? 0 : -100,
-//                         child: Container(
-//                           alignment: Alignment.center,
-//                           decoration: BoxDecoration(
-//                               gradient: LinearGradient(
-//                             colors: [
-//                               const Color.fromARGB(255, 80, 80, 80),
-//                               const Color.from(
-//                                   alpha: 0, red: 1, green: 1, blue: 1)
-//                             ],
-//                             begin: Alignment(0, -1),
-//                             end: Alignment(0, 1),
-//                           )),
-//                           height: 80,
-//                           width: 300,
-//                           child: RichText(
-//                             text: TextSpan(
-//                                 text: skillList[index].name,
-//                                 style: TextStyle(
-//                                     fontWeight: FontWeight.bold)),
-//                             textAlign: TextAlign.center,
-//                             textScaler: TextScaler.linear(2.0),
-//                           ),
-//                         ),
-//                       )
-//                     ],
-//                   )))));
-// },
-//     );
-//   }
-// }
 
 class Skill {
   final String name;

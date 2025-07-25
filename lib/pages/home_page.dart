@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 import 'package:website_proj_1/pages/background_tab.dart';
-import 'package:website_proj_1/pages/custom_navbar.dart';
+import 'package:website_proj_1/pages/custom_classes/custom_navbar.dart';
 import 'package:website_proj_1/pages/introduction_tab.dart';
+import 'package:website_proj_1/pages/projects_tab.dart';
 import 'package:website_proj_1/pages/skills_tab.dart';
 import 'package:website_proj_1/pages/contact_tab.dart';
 
@@ -28,16 +29,13 @@ class MyHomePageState extends StatefulWidget {
 class _MyHomePageStateState extends State<MyHomePageState> {
   // navbarKeys will be for navbar butttons going to
   // sections of this page, not external links.
-  final List<GlobalKey> navbarKeys = List.generate(3, (index) => GlobalKey());
+  final List<GlobalKey> navbarKeys = List.generate(5, (index) => GlobalKey());
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
         body: CustomScrollView(slivers: [
       SliverAppBar(
-        iconTheme: IconThemeData(
-          color: Colors.black,
-        ),
         pinned: true,
         expandedHeight: 150,
         toolbarHeight: 50,
@@ -59,7 +57,12 @@ class _MyHomePageStateState extends State<MyHomePageState> {
       SkillsTab(
         key: navbarKeys[2],
       ),
-      SliverFillRemaining(),
+      ProjectsTab(
+        key: navbarKeys[3],
+      ),
+      ContactsTab(
+        key: navbarKeys[4],
+      ),
     ]));
   }
 

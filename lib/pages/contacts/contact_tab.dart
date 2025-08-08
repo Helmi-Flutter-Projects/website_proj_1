@@ -19,8 +19,7 @@ class _ContactsTabState extends State<ContactsTab> {
         // Header(),
         // Messages(),
         // Socials(),
-        Expanded(
-            child: Container(
+        Container(
           decoration:
               BoxDecoration(color: Theme.of(context).secondaryHeaderColor),
           child: Column(
@@ -36,7 +35,7 @@ class _ContactsTabState extends State<ContactsTab> {
               ])
             ],
           ),
-        ))
+        )
       ]),
     );
   }

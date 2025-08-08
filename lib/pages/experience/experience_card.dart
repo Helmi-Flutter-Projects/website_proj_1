@@ -1,0 +1,107 @@
+import 'package:flutter/material.dart';
+import 'package:website_proj_1/pages/custom_classes/cus_backgrounds.dart';
+import 'package:website_proj_1/pages/experience/exp_classes.dart';
+
+class ExperienceCard extends StatelessWidget {
+  final Experience myExp;
+  const ExperienceCard({super.key, required this.myExp});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: 1178,
+      padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 36),
+      decoration: expBackground,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        mainAxisAlignment: MainAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        spacing: 10,
+        children: [
+          Container(
+            width: double.infinity,
+            clipBehavior: Clip.antiAlias,
+            decoration: ShapeDecoration(
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(24),
+              ),
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              spacing: 36,
+              children: [
+                Column(
+                  mainAxisSize: MainAxisSize.min,
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  spacing: 12,
+                  children: [
+                    SizedBox(
+                      width: double.infinity,
+                      child: Text(
+                        myExp.title,
+                        style: TextStyle(
+                          color: const Color(0xFFFFB87F),
+                          fontSize: 48,
+                          fontFamily: 'Inter',
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                    Text(
+                      myExp.company,
+                      style: TextStyle(
+                        color: const Color(0xFFFFD4B2),
+                        fontSize: 32,
+                        fontFamily: 'Inter',
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                    Row(
+                      mainAxisSize: MainAxisSize.max,
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          (myExp.city == "Remote")
+                              ? myExp.city
+                              : '${myExp.city}, ${myExp.state}',
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontSize: 32,
+                            fontFamily: 'Inter',
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                        Text(
+                          '${myExp.startDate} - ${myExp.endDate}',
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontSize: 32,
+                            fontFamily: 'Inter',
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+                Text(
+                  myExp.description,
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 36,
+                    fontFamily: 'Inter',
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

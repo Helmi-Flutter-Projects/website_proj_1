@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/custom_classes/project_card.dart';
+import 'package:website_proj_1/pages/projects/project_card.dart';
 
 class ProjectsTab extends StatefulWidget {
   const ProjectsTab({super.key});

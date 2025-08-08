@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class CustomNavBar extends StatelessWidget implements PreferredSizeWidget {
-  const CustomNavBar({
+class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
+  const CustomAppBar({
     super.key,
     required this.onNavMenuTap,
   });

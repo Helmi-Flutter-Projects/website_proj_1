@@ -1,14 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
-import 'package:website_proj_1/pages/background_tab.dart';
-import 'package:website_proj_1/pages/custom_classes/custom_navbar.dart';
-import 'package:website_proj_1/pages/introduction_tab.dart';
-import 'package:website_proj_1/pages/projects_tab.dart';
-import 'package:website_proj_1/pages/skills_tab.dart';
-import 'package:website_proj_1/pages/contact_tab.dart';
+import 'package:website_proj_1/pages/experience/experience_tab.dart';
+import 'package:website_proj_1/pages/custom_classes/custom_appbar.dart';
+import 'package:website_proj_1/pages/introduction/introduction_tab.dart';
+import 'package:website_proj_1/pages/projects/projects_tab.dart';
+import 'package:website_proj_1/pages/skills/skills_tab.dart';
+import 'package:website_proj_1/pages/contacts/contact_tab.dart';
 
-class MyHomePageState extends StatefulWidget {
-  const MyHomePageState({super.key});
+class HomePage extends StatefulWidget {
+  const HomePage({super.key});
 
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -18,15 +17,15 @@ class MyHomePageState extends StatefulWidget {
               seedColor: const Color.fromARGB(255, 25, 189, 218))),
       darkTheme: ThemeData.dark(),
       themeMode: ThemeMode.system,
-      home: const MyHomePageState(),
+      home: const HomePage(),
     );
   }
 
   @override
-  State<MyHomePageState> createState() => _MyHomePageStateState();
+  State<HomePage> createState() => _HomePageState();
 }
 
-class _MyHomePageStateState extends State<MyHomePageState> {
+class _HomePageState extends State<HomePage> {
   // navbarKeys will be for navbar butttons going to
   // sections of this page, not external links.
   final List<GlobalKey> navbarKeys = List.generate(5, (index) => GlobalKey());
@@ -42,7 +41,7 @@ class _MyHomePageStateState extends State<MyHomePageState> {
         flexibleSpace: FlexibleSpaceBar(
           title: Center(child: Text("Helmi Hernandez - Portfolio")),
         ),
-        bottom: CustomNavBar(
+        bottom: CustomAppBar(
           onNavMenuTap: (int navIndex) {
             scrollToSection(navIndex);
           },
@@ -51,7 +50,7 @@ class _MyHomePageStateState extends State<MyHomePageState> {
       IntroductionTab(
         key: navbarKeys[0],
       ),
-      BackgroundTab(
+      ExperienceTab(
         key: navbarKeys[1],
       ),
       SkillsTab(

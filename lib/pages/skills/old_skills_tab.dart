@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 
-class SkillsTab extends StatefulWidget {
-  const SkillsTab({super.key});
+class OldSkillsTab extends StatefulWidget {
+  const OldSkillsTab({super.key});
 
   @override
-  State<SkillsTab> createState() => _SkillsTabState();
+  State<OldSkillsTab> createState() => _OldSkillsTabState();
 }
 
-class _SkillsTabState extends State<SkillsTab> {
+class _OldSkillsTabState extends State<OldSkillsTab> {
   final List<Skill> skillList = [
     Skill('Python', 'assets/skills/python.png'),
     Skill('Java', 'assets/skills/java.png'),

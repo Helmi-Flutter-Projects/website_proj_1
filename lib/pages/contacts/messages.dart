@@ -9,7 +9,7 @@ class Messages extends StatefulWidget {
 }
 
 class _MessagesState extends State<Messages> {
-  final _recipientController = TextEditingController();
+  // final _recipientController = TextEditingController();
 
   final _subjectController = TextEditingController();
 

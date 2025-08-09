@@ -6,13 +6,6 @@ class IntroductionTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Having difficulty just trying to make the background
-    // a solid, transparent color. Doing this workaround.
-    // final primaryColor = Theme.of(context).colorScheme.primary;
-    // final r = (primaryColor.r * 255).round();
-    // final g = (primaryColor.g * 255).round();
-    // final b = (primaryColor.b * 255).round();
-
     final hPadding = 20.0;
     final vPadding = 20.0;
 
@@ -21,8 +14,6 @@ class IntroductionTab extends StatelessWidget {
       decoration: baseBackground,
       width: double.infinity,
       padding: EdgeInsets.symmetric(horizontal: hPadding, vertical: vPadding),
-      // padding: const EdgeInsets.symmetric(horizontal: 29, vertical: 10),
-      // padding: const EdgeInsets.symmetric(horizontal: 29),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         mainAxisAlignment: MainAxisAlignment.start,
@@ -35,9 +26,9 @@ class IntroductionTab extends StatelessWidget {
                 children: [
                   TextSpan(
                     text:
-                        'Hi! My name is Helmi. Im a USMC veteran, and currently attending Nova Southeastern University (NSU) as a Computer Science Major.\n\n',
+                        'Hi! My name is Helmi. I\'m a USMC veteran, and currently attending Nova Southeastern University (NSU) as a Computer Science Major.\n\n',
                     style: TextStyle(
-                      color: const Color(0xFF372F29),
+                      color: const Color(0xFF192221),
                       fontSize: 48,
                       fontFamily: 'Inter',
                       fontWeight: FontWeight.w600,
@@ -46,7 +37,7 @@ class IntroductionTab extends StatelessWidget {
                   TextSpan(
                     text: 'Expected Graduation: Dec 2027.',
                     style: TextStyle(
-                      color: const Color(0xFF372F29),
+                      color: const Color(0xFF192221),
                       fontSize: 48,
                       fontStyle: FontStyle.italic,
                       fontFamily: 'Inter',

@@ -66,6 +66,6 @@ final List<Experience> expList = [
     startDate: "Feb 2015",
     endDate: "Dec 2019",
     description:
-        "Inspected, maintained, and repaired the F402B engine, while conducting the duties of an enlisted member.",
+        "Inspected, maintained, and repaired the F402B engine, while conducting the duties of an enlisted service member.",
   ),
 ];

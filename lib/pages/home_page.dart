@@ -9,18 +9,6 @@ import 'package:website_proj_1/pages/contacts/contact_tab.dart';
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
 
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      theme: ThemeData(
-          useMaterial3: true,
-          colorScheme: ColorScheme.fromSeed(
-              seedColor: const Color.fromARGB(255, 25, 189, 218))),
-      darkTheme: ThemeData.dark(),
-      themeMode: ThemeMode.system,
-      home: const HomePage(),
-    );
-  }
-
   @override
   State<HomePage> createState() => _HomePageState();
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:website_proj_1/pages/custom_classes/cus_backgrounds.dart';
+import 'package:website_proj_1/pages/custom_classes/custom_colors.dart';
 import 'package:website_proj_1/pages/experience/exp_classes.dart';
 
 class ExperienceCard extends StatelessWidget {
@@ -9,7 +10,7 @@ class ExperienceCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 1178,
+      width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 36),
       decoration: expBackground,
       child: Column(
@@ -43,7 +44,7 @@ class ExperienceCard extends StatelessWidget {
                       child: Text(
                         myExp.title,
                         style: TextStyle(
-                          color: const Color(0xFFFFB87F),
+                          color: colSecondary,
                           fontSize: 48,
                           fontFamily: 'Inter',
                           fontWeight: FontWeight.w600,
@@ -53,7 +54,7 @@ class ExperienceCard extends StatelessWidget {
                     Text(
                       myExp.company,
                       style: TextStyle(
-                        color: const Color(0xFFFFD4B2),
+                        color: colSecondaryLight,
                         fontSize: 32,
                         fontFamily: 'Inter',
                         fontWeight: FontWeight.w600,

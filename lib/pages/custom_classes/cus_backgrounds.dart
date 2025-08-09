@@ -1,10 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:website_proj_1/pages/custom_classes/custom_colors.dart';
 
 BoxDecoration baseBackground = BoxDecoration(
   gradient: LinearGradient(
     begin: Alignment(0.0, -1.00),
     end: Alignment(0.0, 1.00),
-    colors: [Colors.white, const Color(0xFFAAF4EE), Colors.white],
+    colors: [Colors.white, colPrimaryLight, Colors.white],
   ),
 );
 
@@ -12,13 +13,16 @@ ShapeDecoration expBackground = ShapeDecoration(
   gradient: LinearGradient(
     begin: Alignment(0.0, -1.00),
     end: Alignment(0.0, 1.00),
-    colors: [const Color(0xFF372F29), const Color.fromARGB(255, 85, 70, 58)],
+    colors: [
+      colSecondaryDark,
+      const Color.fromARGB(255, 85, 70, 58)
+    ], // The secondond color is a lighter colSecondaryDark.
   ),
   shape: RoundedRectangleBorder(
     side: BorderSide(
       width: 8,
       strokeAlign: BorderSide.strokeAlignCenter,
-      color: const Color(0xFFFFB87F),
+      color: colSecondaryLight,
     ),
     borderRadius: BorderRadius.circular(31),
   ),

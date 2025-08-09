@@ -48,9 +48,9 @@ final List<ProjectCard> projectList = [
       borderRadius: BorderRadius.all(Radius.circular(12)),
       gradient: LinearGradient(
         colors: <Color>[
-          CustomColors(alpha: 150).getFlutter_1(),
-          CustomColors(alpha: 150).getFlutter_2(),
-          CustomColors(alpha: 150).getFlutter_3(),
+          // CustomColors(alpha: 150).getFlutter_1(),
+          // CustomColors(alpha: 150).getFlutter_2(),
+          // CustomColors(alpha: 150).getFlutter_3(),
         ],
         begin: Alignment.topLeft,
         // end: Alignment(-0.6, 0.0),
@@ -81,9 +81,9 @@ final List<ProjectCard> projectList = [
       borderRadius: BorderRadius.all(Radius.circular(12)),
       gradient: LinearGradient(
         colors: <Color>[
-          CustomColors(alpha: 150).getRenpy_1(),
-          CustomColors(alpha: 150).getRenpy_2(),
-          CustomColors(alpha: 150).getRenpy_3(),
+          // CustomColors(alpha: 150).getRenpy_1(),
+          // CustomColors(alpha: 150).getRenpy_2(),
+          // CustomColors(alpha: 150).getRenpy_3(),
         ],
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,

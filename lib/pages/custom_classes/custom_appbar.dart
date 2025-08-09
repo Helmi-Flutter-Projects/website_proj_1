@@ -14,7 +14,7 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   Widget build(BuildContext context) {
     var tabName = [
       "Introduction",
-      "Background",
+      "Experience",
       "Skills",
       "Projects",
       "Contacts",

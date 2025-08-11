@@ -6,7 +6,7 @@ class IntroductionTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final hPadding = 20.0;
+    final hPadding = 100.0;
     final vPadding = 20.0;
 
     return SliverToBoxAdapter(

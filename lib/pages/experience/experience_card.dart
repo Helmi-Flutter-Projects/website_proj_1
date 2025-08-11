@@ -51,7 +51,7 @@ class ExperienceCard extends StatelessWidget {
                         ),
                       ),
                     ),
-                    Text(
+                    SelectableText(
                       myExp.company,
                       style: TextStyle(
                         color: colSecondaryLight,
@@ -65,7 +65,7 @@ class ExperienceCard extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
+                        SelectableText(
                           (myExp.city == "Remote")
                               ? myExp.city
                               : '${myExp.city}, ${myExp.state}',
@@ -76,7 +76,7 @@ class ExperienceCard extends StatelessWidget {
                             fontWeight: FontWeight.w600,
                           ),
                         ),
-                        Text(
+                        SelectableText(
                           '${myExp.startDate} - ${myExp.endDate}',
                           style: TextStyle(
                             color: Colors.white,
@@ -89,7 +89,7 @@ class ExperienceCard extends StatelessWidget {
                     ),
                   ],
                 ),
-                Text(
+                SelectableText(
                   myExp.description,
                   style: TextStyle(
                     color: Colors.white,

@@ -16,19 +16,31 @@ class Skill {
   }
 }
 
-final List<Skill> skillList = [
+final List<Skill> progLangList = [
   Skill('Python', 'assets/skills/python.png'),
   Skill('Java', 'assets/skills/java.png'),
   Skill('C#', 'assets/skills/c-sharp.png'),
   Skill('C++', 'assets/skills/c-.png'),
-  Skill('Git', 'assets/skills/git_icon.png'),
+  Skill('Dart', 'assets/skills/dart.png'),
+];
+
+final List<Skill> webAppsList = [
+  Skill('Flutter', 'assets/skills/flutter.png'),
+  Skill('Figma', 'assets/skills/figma.png'),
   Skill('HTML', 'assets/skills/html.png'),
   Skill('CSS', 'assets/skills/css.png'),
-  Skill('PostgreSQL', 'assets/skills/postgre.png'),
-  Skill('SQL', 'assets/skills/sql_icon.png'),
-  Skill('Visual Studio', 'assets/skills/visual-basic.png'),
+];
+
+final List<Skill> gameDesList = [
   Skill('Unity', 'assets/skills/unity.png'),
   Skill('Ren\'Py', 'assets/skills/renpy.png'),
-  Skill('Flutter', 'assets/skills/flutter.png'),
-  Skill('Dart', 'assets/skills/dart.png'),
+  Skill('Blender', 'assets/skills/blender.png'),
+  Skill('Krita', 'assets/skills/krita.png'),
+];
+
+final List<Skill> otherSkillsList = [
+  Skill('Git', 'assets/skills/git_icon.png'),
+  Skill('GitHub', 'assets/skills/github.png'),
+  Skill('SQL', 'assets/skills/sql_icon.png'),
+  Skill('PostgreSQL', 'assets/skills/postgre.png'),
 ];

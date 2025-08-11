@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:website_proj_1/pages/custom_classes/cus_backgrounds.dart';
 import 'package:website_proj_1/pages/experience/exp_classes.dart';
-import 'package:website_proj_1/pages/experience/exp_title.dart';
+import 'package:website_proj_1/pages/custom_classes/section_title.dart';
 import 'package:website_proj_1/pages/experience/experience_card.dart';
 
 class ExperienceTab extends StatefulWidget {
@@ -12,7 +12,7 @@ class ExperienceTab extends StatefulWidget {
 }
 
 class _ExperienceTabState extends State<ExperienceTab> {
-  final hPadding = 20.0;
+  final hPadding = 100.0;
   final vPadding = 20.0;
 
   @override
@@ -29,7 +29,7 @@ class _ExperienceTabState extends State<ExperienceTab> {
           crossAxisAlignment: CrossAxisAlignment.center,
           spacing: 24,
           children: [
-            ExpTitle(),
+            SectionTitle(title: "Experience"),
             for (var i = 0; i < expList.length; i++)
               ExperienceCard(myExp: expList[i]),
           ],

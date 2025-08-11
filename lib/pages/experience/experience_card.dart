@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/custom_classes/cus_backgrounds.dart';
-import 'package:website_proj_1/pages/custom_classes/custom_colors.dart';
+import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
+import 'package:website_proj_1/custom_classes/custom_colors.dart';
 import 'package:website_proj_1/pages/experience/exp_classes.dart';
 
 class ExperienceCard extends StatelessWidget {

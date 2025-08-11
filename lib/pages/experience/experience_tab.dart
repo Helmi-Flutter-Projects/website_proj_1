@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/pages/custom_classes/cus_backgrounds.dart';
+import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
 import 'package:website_proj_1/pages/experience/exp_classes.dart';
-import 'package:website_proj_1/pages/custom_classes/section_title.dart';
+import 'package:website_proj_1/custom_classes/section_title.dart';
 import 'package:website_proj_1/pages/experience/experience_card.dart';
 
 class ExperienceTab extends StatefulWidget {

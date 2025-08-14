@@ -16,8 +16,6 @@ dependencies:
   provider: ^6.1.2
   url_launcher: ^6.3.1
   font_awesome_flutter: ^10.8.0
-  flutter_staggered_animations: ^1.1.1
-  flutter_email_sender: ^7.0.0
   sliver_tools: ^0.2.12
 
 dev_dependencies:
@@ -33,4 +31,3 @@ flutter:
     - assets/backgrounds/
     - assets/skills/
     - assets/projects/
-    # - assets/downloadables/hdh_resume.pdf

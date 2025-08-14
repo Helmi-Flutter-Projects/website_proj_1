@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/custom_classes/custom_colors.dart';
 
 class Emails extends StatelessWidget {
   const Emails({super.key});

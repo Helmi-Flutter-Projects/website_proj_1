@@ -45,9 +45,9 @@ class _HomePageState extends State<HomePage> {
         SkillsTab(
           key: navbarKeys[2],
         ),
-        // ProjectsTab(
-        //   key: navbarKeys[3],
-        // ),
+        ProjectsTab(
+          key: navbarKeys[3],
+        ),
         ContactsTab(
           key: navbarKeys[4],
         ),

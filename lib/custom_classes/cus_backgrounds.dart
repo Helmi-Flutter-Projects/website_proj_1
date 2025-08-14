@@ -15,10 +15,12 @@ BoxDecoration contactBackground = BoxDecoration(
     end: Alignment(0.0, 1.00),
     colors: [
       colSecondaryDark,
-      const Color.fromARGB(255, 85, 70, 58)
+      colSecondaryDark
     ], // The secondond color is a lighter colSecondaryDark.
   ),
 );
+
+double expBackgroundRadius = 16.0;
 
 ShapeDecoration expBackground = ShapeDecoration(
   gradient: LinearGradient(
@@ -35,7 +37,7 @@ ShapeDecoration expBackground = ShapeDecoration(
       strokeAlign: BorderSide.strokeAlignCenter,
       color: colSecondaryLight,
     ),
-    borderRadius: BorderRadius.circular(31),
+    borderRadius: BorderRadius.circular(expBackgroundRadius),
   ),
   shadows: [
     BoxShadow(

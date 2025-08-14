@@ -2,9 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:sliver_tools/sliver_tools.dart';
 import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
 import 'package:website_proj_1/custom_classes/section_title.dart';
-import 'package:website_proj_1/pages/skills/skills_card.dart';
 import 'package:website_proj_1/pages/skills/skills_class.dart';
-import 'package:website_proj_1/pages/skills/skills_grid.dart';
 import 'package:website_proj_1/pages/skills/skills_grid.dart';
 
 class SkillsTab extends StatefulWidget {
@@ -28,7 +26,7 @@ class _SkillsTabState extends State<SkillsTab> {
             vertical: vPadding,
           ),
           sliver: MultiSliver(children: [
-            SectionTitle(title: "Experience"),
+            SectionTitle(title: "Skills"),
             SectionTitle(
               title: "Programming Languages",
               fontSize: 48.0,

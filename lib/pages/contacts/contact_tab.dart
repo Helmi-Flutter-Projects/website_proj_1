@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
 import 'package:website_proj_1/pages/contacts/emails.dart';
-import 'package:website_proj_1/pages/contacts/header.dart';
-import 'package:website_proj_1/pages/contacts/messages.dart';
 import 'package:website_proj_1/pages/contacts/socials.dart';
 import 'package:website_proj_1/custom_classes/custom_colors.dart';
 import 'package:website_proj_1/custom_classes/section_title.dart';

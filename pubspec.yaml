@@ -32,4 +32,5 @@ flutter:
   assets:
     - assets/backgrounds/
     - assets/skills/
-    - assets/downloadables/hdh_resume.pdf
+    - assets/projects/
+    # - assets/downloadables/hdh_resume.pdf

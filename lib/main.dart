@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:website_proj_1/cus_theme.dart';
 import 'package:website_proj_1/pages/home_page.dart';
 import 'package:provider/provider.dart';
+
+final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 
 void main() {
   runApp(const MyApp());
@@ -14,13 +17,10 @@ class MyApp extends StatelessWidget {
     return ChangeNotifierProvider(
       create: (context) => MyAppState(),
       child: MaterialApp(
-        title: 'Website Project 1',
-        theme: ThemeData(
-          useMaterial3: true,
-          colorScheme: ColorScheme.fromSeed(
-              seedColor: const Color.fromARGB(255, 19, 111, 128)),
-        ),
-        home: MyHomePageState(),
+        navigatorKey: navigatorKey,
+        title: 'Helmi Hernandez - Portfolio',
+        theme: cusTheme,
+        home: HomePage(),
       ),
     );
   }

@@ -1,0 +1,40 @@
+import 'package:flutter/material.dart';
+import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
+import 'package:website_proj_1/pages/experience/exp_class.dart';
+import 'package:website_proj_1/custom_classes/section_title.dart';
+import 'package:website_proj_1/pages/experience/experience_card.dart';
+
+class ExperienceTab extends StatefulWidget {
+  const ExperienceTab({super.key});
+
+  @override
+  State<ExperienceTab> createState() => _ExperienceTabState();
+}
+
+class _ExperienceTabState extends State<ExperienceTab> {
+  final hPadding = 100.0;
+  final vPadding = 20.0;
+
+  @override
+  Widget build(BuildContext context) {
+    return SliverList(
+        delegate: SliverChildListDelegate([
+      Container(
+        width: double.infinity,
+        padding: EdgeInsets.symmetric(horizontal: hPadding, vertical: vPadding),
+        decoration: baseBackground,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          spacing: 24,
+          children: [
+            SectionTitle(title: "Experience"),
+            for (var i = 0; i < expList.length; i++)
+              ExperienceCard(myExp: expList[i]),
+          ],
+        ),
+      )
+    ]));
+  }
+}

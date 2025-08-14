@@ -5,30 +5,29 @@ class Emails extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.end,
+      crossAxisAlignment: CrossAxisAlignment.start,
       spacing: 10.0,
       children: [
-        Text(
+        SelectableText(
           "Emails:",
           textAlign: TextAlign.center,
-          textScaler: TextScaler.linear(2.0),
+          textScaler: TextScaler.linear(1.0),
+          style: TextStyle(
+              fontSize: 64, color: const Color.fromARGB(255, 255, 232, 214)),
         ),
-        Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          spacing: 5.0,
-          children: [
-            Text(
-              "helmi.d.hernandez@gmail.com",
-              textAlign: TextAlign.left,
-              textScaler: TextScaler.linear(1.2),
-            ),
-            Text(
-              "hh757@mynsu.nova.edu",
-              textAlign: TextAlign.left,
-              textScaler: TextScaler.linear(1.2),
-            ),
-          ],
+        SelectableText(
+          "helmi.d.hernandez@gmail.com",
+          textAlign: TextAlign.left,
+          textScaler: TextScaler.linear(1.0),
+          style: TextStyle(fontSize: 24, color: Colors.white),
+        ),
+        SelectableText(
+          "hh757@mynsu.nova.edu",
+          textAlign: TextAlign.left,
+          textScaler: TextScaler.linear(1.0),
+          style: TextStyle(fontSize: 24, color: Colors.white),
         )
       ],
     );

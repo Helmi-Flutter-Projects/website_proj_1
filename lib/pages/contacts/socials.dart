@@ -15,32 +15,56 @@ class _SocialsState extends State<Socials> {
   final Uri githubUri =
       Uri(scheme: 'https', host: 'github.com', path: '/helmidh1');
 
-  final double iconSize = 50.0;
+  final double iconSize = 64.0;
+  final double fontSize = 36.0;
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.end,
+      crossAxisAlignment: CrossAxisAlignment.end,
       children: [
-        IconButton(
-          icon: FaIcon(
-            FontAwesomeIcons.linkedin,
-            color: Color.fromARGB(255, 10, 102, 194),
-            size: iconSize,
-          ),
-          onPressed: () async {
-            await launchUrl(linkedInUri);
-          },
+        Row(
+          mainAxisAlignment: MainAxisAlignment.end,
+          children: [
+            SelectableText(
+              "LinkedIn:",
+              // textAlign: TextAlign.right,
+              textScaler: TextScaler.linear(1.0),
+              style: TextStyle(fontSize: fontSize, color: Colors.white),
+            ),
+            IconButton(
+              icon: FaIcon(
+                FontAwesomeIcons.linkedin,
+                color: Color.fromARGB(255, 10, 102, 194),
+                size: iconSize,
+              ),
+              onPressed: () async {
+                await launchUrl(linkedInUri);
+              },
+            ),
+          ],
         ),
-        IconButton(
-          icon: FaIcon(
-            FontAwesomeIcons.github,
-            color: Color.fromARGB(255, 129, 34, 144),
-            size: iconSize,
-          ),
-          onPressed: () async {
-            await launchUrl(githubUri);
-          },
+        Row(
+          mainAxisAlignment: MainAxisAlignment.end,
+          children: [
+            SelectableText(
+              "GitHub:",
+              // textAlign: TextAlign.right,
+              textScaler: TextScaler.linear(1.0),
+              style: TextStyle(fontSize: fontSize, color: Colors.white),
+            ),
+            IconButton(
+              icon: FaIcon(
+                FontAwesomeIcons.github,
+                color: Color.fromARGB(255, 129, 34, 144),
+                size: iconSize,
+              ),
+              onPressed: () async {
+                await launchUrl(githubUri);
+              },
+            ),
+          ],
         ),
       ],
     );

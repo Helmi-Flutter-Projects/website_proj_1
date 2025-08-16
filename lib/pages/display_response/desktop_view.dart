@@ -6,14 +6,14 @@ import 'package:website_proj_1/pages/projects/projects_tab.dart';
 import 'package:website_proj_1/pages/skills/skills_tab.dart';
 import 'package:website_proj_1/pages/contacts/contact_tab.dart';
 
-class HomePage extends StatefulWidget {
-  const HomePage({super.key});
+class DesktopView extends StatefulWidget {
+  const DesktopView({super.key});
 
   @override
-  State<HomePage> createState() => _HomePageState();
+  State<DesktopView> createState() => _DesktopViewState();
 }
 
-class _HomePageState extends State<HomePage> {
+class _DesktopViewState extends State<DesktopView> {
   // navbarKeys will be for navbar butttons going to
   // sections of this page, not external links.
   final List<GlobalKey> navbarKeys = List.generate(5, (index) => GlobalKey());
@@ -25,7 +25,7 @@ class _HomePageState extends State<HomePage> {
           body: CustomScrollView(slivers: [
         SliverAppBar(
           pinned: true,
-          expandedHeight: 150,
+          expandedHeight: 120,
           toolbarHeight: 50,
           flexibleSpace: FlexibleSpaceBar(
             title: Center(child: Text("Helmi Hernandez - Portfolio")),

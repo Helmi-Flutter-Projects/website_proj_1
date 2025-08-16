@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:website_proj_1/custom_classes/custom_colors.dart';
+import 'package:website_proj_1/custom_classes/constants.dart';
 
 class ProjCardButton extends StatefulWidget {
   final String scheme;

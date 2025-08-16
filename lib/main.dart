@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/cus_theme.dart';
-import 'package:website_proj_1/pages/home_page.dart';
+import 'package:website_proj_1/custom_classes/cus_theme.dart';
+import 'package:website_proj_1/pages/display_response/response_layout.dart';
+import 'package:website_proj_1/pages/display_response/desktop_view.dart';
 import 'package:provider/provider.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
@@ -20,7 +21,8 @@ class MyApp extends StatelessWidget {
         navigatorKey: navigatorKey,
         title: 'Helmi Hernandez - Portfolio',
         theme: cusTheme,
-        home: HomePage(),
+        // home: HomePage(),
+        home: ResponseLayout(),
       ),
     );
   }

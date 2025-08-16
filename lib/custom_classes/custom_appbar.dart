@@ -1,25 +1,19 @@
 import 'package:flutter/material.dart';
+import 'package:website_proj_1/custom_classes/constants.dart';
 
 class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
+  final Function(int) onNavMenuTap;
+
   const CustomAppBar({
     super.key,
     required this.onNavMenuTap,
   });
-  final Function(int) onNavMenuTap;
 
   @override
   Size get preferredSize => Size.fromHeight(50);
 
   @override
   Widget build(BuildContext context) {
-    var tabName = [
-      "Introduction",
-      "Experience",
-      "Skills",
-      "Projects",
-      "Contacts",
-    ];
-
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [

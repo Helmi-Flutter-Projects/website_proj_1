@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:website_proj_1/custom_classes/constants.dart';
 
 class Emails extends StatelessWidget {
   const Emails({super.key});
@@ -18,13 +19,13 @@ class Emails extends StatelessWidget {
               fontSize: 64, color: const Color.fromARGB(255, 255, 232, 214)),
         ),
         SelectableText(
-          "helmi.d.hernandez@gmail.com",
+          email_1,
           textAlign: TextAlign.left,
           textScaler: TextScaler.linear(1.0),
           style: TextStyle(fontSize: 24, color: Colors.white),
         ),
         SelectableText(
-          "hh757@mynsu.nova.edu",
+          email_2,
           textAlign: TextAlign.left,
           textScaler: TextScaler.linear(1.0),
           style: TextStyle(fontSize: 24, color: Colors.white),

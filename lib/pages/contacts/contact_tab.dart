@@ -2,8 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
 import 'package:website_proj_1/pages/contacts/emails.dart';
 import 'package:website_proj_1/pages/contacts/socials.dart';
-import 'package:website_proj_1/custom_classes/custom_colors.dart';
+import 'package:website_proj_1/custom_classes/constants.dart';
 import 'package:website_proj_1/custom_classes/section_title.dart';
+import 'package:website_proj_1/pages/display_response/responsive_var.dart';
 
 class ContactsTab extends StatefulWidget {
   const ContactsTab({super.key});
@@ -13,16 +14,14 @@ class ContactsTab extends StatefulWidget {
 }
 
 class _ContactsTabState extends State<ContactsTab> {
-  final hPadding = 100.0;
-  final vPadding = 20.0;
-
   @override
   Widget build(BuildContext context) {
     return SliverList(
       delegate: SliverChildListDelegate([
         Container(
-          padding:
-              EdgeInsets.symmetric(horizontal: hPadding, vertical: vPadding),
+          // padding: EdgeInsets.symmetric(
+          //     horizontal: desktopHPadding, vertical: desktopVPadding),
+          padding: (currentWidth < mobileWidth) ? mobilePadding : destopPadding,
           decoration: contactBackground,
           child: Column(
             children: [

@@ -1,0 +1,22 @@
+import 'package:flutter/material.dart';
+
+int currentWidth = 600;
+final int mobileWidth = 950;
+
+// Padding for sections
+final desktopHPadding = 100.0;
+final desktopVPadding = 20.0;
+final mobileHPadding = 20.0;
+final mobileVPadding = 20.0;
+
+EdgeInsetsGeometry destopPadding = EdgeInsets.symmetric(
+    horizontal: desktopHPadding, vertical: desktopVPadding);
+
+EdgeInsetsGeometry mobilePadding =
+    EdgeInsets.symmetric(horizontal: mobileHPadding, vertical: desktopVPadding);
+
+// Font sizes
+final double desktopSectionHeaderFontSize = 96;
+final double mobileSectionHeaderFontSize = 48;
+final double desktopSubSectionHeaderFontSize = 48;
+final double mobileSubSectionHeaderFontSize = 24;

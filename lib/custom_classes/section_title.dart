@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/custom_classes/custom_colors.dart';
+import 'package:website_proj_1/custom_classes/constants.dart';
+import 'package:website_proj_1/pages/display_response/responsive_var.dart';
 
 class SectionTitle extends StatelessWidget {
   final String title;
-  final double? fontSize;
+  final bool? subSection;
   final Color? color;
   const SectionTitle(
       {super.key,
       required this.title,
-      this.fontSize = 96,
+      this.subSection = false,
       this.color = colPrimaryDark});
 
   @override
@@ -19,7 +20,13 @@ class SectionTitle extends StatelessWidget {
         title,
         style: TextStyle(
           color: color,
-          fontSize: fontSize,
+          fontSize: (subSection == false)
+              ? (currentWidth < mobileWidth)
+                  ? mobileSectionHeaderFontSize
+                  : desktopSectionHeaderFontSize
+              : (currentWidth < mobileWidth)
+                  ? mobileSubSectionHeaderFontSize
+                  : desktopSubSectionHeaderFontSize,
           fontFamily: 'Inter',
           fontWeight: FontWeight.w600,
         ),

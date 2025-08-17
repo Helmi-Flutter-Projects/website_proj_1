@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/mobile_drawer.dart';
+import 'package:website_proj_1/custom_classes/mobile_drawer.dart';
 import 'package:website_proj_1/pages/experience/experience_tab.dart';
 import 'package:website_proj_1/pages/introduction/introduction_tab.dart';
 import 'package:website_proj_1/pages/projects/projects_tab.dart';
@@ -28,16 +28,8 @@ class _MobileViewState extends State<MobileView> {
         slivers: [
           SliverAppBar(
             floating: true,
-            expandedHeight: 100,
-            flexibleSpace: Expanded(
-              child: Padding(
-                padding: const EdgeInsets.all(24.0),
-                // child: FittedBox(
-                //   fit: BoxFit.fitWidth,
-                //   child: Text("Helmi Hernandez - Portfolio"),
-                // ),
-              ),
-            ),
+            expandedHeight: 50,
+            title: Center(child: Text("Helmi Hernandez - Portfolio")),
           ),
           IntroductionTab(
             key: navbarKeys[0],

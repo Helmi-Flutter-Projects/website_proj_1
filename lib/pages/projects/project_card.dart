@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
+import 'package:website_proj_1/pages/display_response/responsive_var.dart';
 import 'package:website_proj_1/pages/projects/proj_card_button.dart';
 import 'package:website_proj_1/pages/projects/proj_card_desc.dart';
 import 'package:website_proj_1/pages/projects/proj_card_title.dart';
@@ -16,7 +17,10 @@ class ProjectCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       decoration: expBackground,
-      margin: EdgeInsets.all(16.0),
+      // margin: contentPadding,
+      margin: (currentWidth < mobileWidth)
+          ? mobileContentPadding
+          : destopContentPadding,
       width: double.infinity,
       child: ClipRRect(
           borderRadius: BorderRadius.circular(expBackgroundRadius - 4.0),

@@ -21,7 +21,6 @@ class _ExperienceTabState extends State<ExperienceTab> {
     return SliverToBoxAdapter(
       child: Container(
         width: double.infinity,
-        // padding: EdgeInsets.symmetric(horizontal: hPadding, vertical: vPadding),
         padding: (currentWidth < mobileWidth) ? mobilePadding : destopPadding,
         decoration: baseBackground,
         child: Flexible(
@@ -33,7 +32,13 @@ class _ExperienceTabState extends State<ExperienceTab> {
             children: [
               SectionTitle(title: "Experience"),
               for (var i = 0; i < expList.length; i++)
-                ExperienceCard(myExp: expList[i]),
+                Padding(
+                  // padding: contentPadding,
+                  padding: (currentWidth < mobileWidth)
+                      ? mobileContentPadding
+                      : destopContentPadding,
+                  child: ExperienceCard(myExp: expList[i]),
+                ),
             ],
           ),
         ),

@@ -15,6 +15,12 @@ EdgeInsetsGeometry destopPadding = EdgeInsets.symmetric(
 EdgeInsetsGeometry mobilePadding =
     EdgeInsets.symmetric(horizontal: mobileHPadding, vertical: desktopVPadding);
 
+EdgeInsetsGeometry destopContentPadding =
+    EdgeInsets.symmetric(horizontal: 50, vertical: 25);
+
+EdgeInsetsGeometry mobileContentPadding =
+    EdgeInsets.symmetric(horizontal: 25, vertical: 10);
+
 // Font sizes
 final double desktopSectionHeaderFontSize = 96;
 final double mobileSectionHeaderFontSize = 48;

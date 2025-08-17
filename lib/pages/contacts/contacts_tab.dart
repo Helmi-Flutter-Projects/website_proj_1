@@ -19,23 +19,32 @@ class _ContactsTabState extends State<ContactsTab> {
     return SliverList(
       delegate: SliverChildListDelegate([
         Container(
-          // padding: EdgeInsets.symmetric(
-          //     horizontal: desktopHPadding, vertical: desktopVPadding),
           padding: (currentWidth < mobileWidth) ? mobilePadding : destopPadding,
           decoration: contactBackground,
           child: Column(
+            spacing: 10,
             children: [
               SectionTitle(
                 title: "Contact Me",
                 color: colSecondaryLight,
               ),
-              Row(children: [
-                Expanded(flex: 2, child: Emails()),
-                Expanded(
-                    flex: 1,
-                    child: Align(
-                        alignment: Alignment.bottomRight, child: Socials())),
-              ])
+              (currentWidth < mobileWidth)
+                  ? Column(
+                      spacing: 10,
+                      children: [
+                        Align(alignment: Alignment.centerLeft, child: Emails()),
+                        Align(
+                            alignment: Alignment.centerLeft, child: Socials()),
+                      ],
+                    )
+                  : Row(children: [
+                      Expanded(flex: 2, child: Emails()),
+                      Expanded(
+                          flex: 1,
+                          child: Align(
+                              alignment: Alignment.bottomRight,
+                              child: Socials())),
+                    ])
             ],
           ),
         )

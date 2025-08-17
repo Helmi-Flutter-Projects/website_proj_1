@@ -14,9 +14,7 @@ class ExpTitle extends StatelessWidget {
         title,
         style: TextStyle(
           color: colSecondary,
-          fontSize: (currentWidth < mobileWidth)
-              ? mobileExpHeader1FontSize
-              : desktopExpHeader1FontSize,
+          fontSize: (currentWidth < mobileWidth) ? header3 : header2,
           fontFamily: 'Inter',
           fontWeight: FontWeight.w600,
         ),

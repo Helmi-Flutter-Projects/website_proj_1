@@ -12,9 +12,7 @@ class ExpCompany extends StatelessWidget {
       company,
       style: TextStyle(
         color: colSecondaryLight,
-        fontSize: (currentWidth < mobileWidth)
-            ? mobileExpHeader2FontSize
-            : desktopExpHeader2FontSize,
+        fontSize: (currentWidth < mobileWidth) ? header5 : header4,
         fontFamily: 'Inter',
         fontWeight: FontWeight.w600,
       ),

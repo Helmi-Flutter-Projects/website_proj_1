@@ -11,9 +11,7 @@ class ExpDescription extends StatelessWidget {
       description,
       style: TextStyle(
         color: Colors.white,
-        fontSize: (currentWidth < mobileWidth)
-            ? mobileExpDescFontSize
-            : desktopExpDescFontSize,
+        fontSize: (currentWidth < mobileWidth) ? header5 : header4,
         fontFamily: 'Inter',
         fontWeight: FontWeight.w600,
       ),

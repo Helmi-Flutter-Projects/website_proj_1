@@ -4,7 +4,7 @@ import 'package:website_proj_1/pages/experience/experience_tab.dart';
 import 'package:website_proj_1/pages/introduction/introduction_tab.dart';
 import 'package:website_proj_1/pages/projects/projects_tab.dart';
 import 'package:website_proj_1/pages/skills/skills_tab.dart';
-import 'package:website_proj_1/pages/contacts/contact_tab.dart';
+import 'package:website_proj_1/pages/contacts/contacts_tab.dart';
 
 class MobileView extends StatefulWidget {
   const MobileView({super.key});

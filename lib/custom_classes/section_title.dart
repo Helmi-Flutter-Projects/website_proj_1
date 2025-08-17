@@ -22,11 +22,11 @@ class SectionTitle extends StatelessWidget {
           color: color,
           fontSize: (subSection == false)
               ? (currentWidth < mobileWidth)
-                  ? mobileSectionHeaderFontSize
-                  : desktopSectionHeaderFontSize
+                  ? header2
+                  : header1
               : (currentWidth < mobileWidth)
-                  ? mobileSubSectionHeaderFontSize
-                  : desktopSubSectionHeaderFontSize,
+                  ? header5
+                  : header2,
           fontFamily: 'Inter',
           fontWeight: FontWeight.w600,
         ),

@@ -22,16 +22,9 @@ EdgeInsetsGeometry mobileContentPadding =
     EdgeInsets.symmetric(horizontal: 25, vertical: 10);
 
 // Font sizes
-final double desktopSectionHeaderFontSize = 96;
-final double mobileSectionHeaderFontSize = 48;
-final double desktopSubSectionHeaderFontSize = 48;
-final double mobileSubSectionHeaderFontSize = 24;
-
-final double desktopExpHeader1FontSize = 48;
-final double mobileExpHeader1FontSize = 36;
-final double desktopExpHeader2FontSize = 32;
-final double mobileExpHeader2FontSize = 24;
-final double desktopExpHeader3FontSize = 32;
-final double mobileExpHeader3FontSize = 24;
-final double desktopExpDescFontSize = 32;
-final double mobileExpDescFontSize = 24;
+final double header1 = 96;
+final double header2 = 48;
+final double header3 = 36;
+final double header4 = 32;
+final double header5 = 24;
+final double header6 = 16;

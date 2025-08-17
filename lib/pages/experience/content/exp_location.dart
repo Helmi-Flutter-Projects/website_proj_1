@@ -12,9 +12,7 @@ class ExpLocation extends StatelessWidget {
       (city == "Remote") ? city : '$city, $state',
       style: TextStyle(
         color: Colors.white,
-        fontSize: (currentWidth < mobileWidth)
-            ? mobileExpHeader3FontSize
-            : desktopExpHeader3FontSize,
+        fontSize: (currentWidth < mobileWidth) ? header5 : header4,
         fontFamily: 'Inter',
         fontWeight: FontWeight.w600,
       ),

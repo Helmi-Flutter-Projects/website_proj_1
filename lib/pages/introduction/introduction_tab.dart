@@ -8,9 +8,6 @@ class IntroductionTab extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final double desktopFontSize = 48;
-    final double mobileFontSize = 24;
-
     return SliverToBoxAdapter(
         child: Container(
       decoration: baseBackground,
@@ -33,9 +30,8 @@ class IntroductionTab extends StatelessWidget {
                           'Hi! My name is Helmi. I\'m a USMC veteran, and currently attending Nova Southeastern University (NSU) as a Computer Science Major.\n\n',
                       style: TextStyle(
                         color: colPrimaryDark,
-                        fontSize: (currentWidth < mobileWidth)
-                            ? mobileFontSize
-                            : desktopFontSize,
+                        fontSize:
+                            (currentWidth < mobileWidth) ? header5 : header2,
                         fontFamily: 'Inter',
                         fontWeight: FontWeight.w600,
                       ),
@@ -44,10 +40,8 @@ class IntroductionTab extends StatelessWidget {
                       text: 'Expected Graduation: Dec 2027.',
                       style: TextStyle(
                         color: colPrimaryDark,
-                        // fontSize: 48,
-                        fontSize: (currentWidth < mobileWidth)
-                            ? mobileFontSize
-                            : desktopFontSize,
+                        fontSize:
+                            (currentWidth < mobileWidth) ? header5 : header2,
                         fontStyle: FontStyle.italic,
                         fontFamily: 'Inter',
                         fontWeight: FontWeight.w600,

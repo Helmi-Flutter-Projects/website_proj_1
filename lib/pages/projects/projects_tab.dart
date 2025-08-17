@@ -9,9 +9,6 @@ import 'package:website_proj_1/pages/projects/project_class.dart';
 class ProjectsTab extends StatelessWidget {
   const ProjectsTab({super.key});
 
-  final hPadding = 100.0;
-  final vPadding = 20.0;
-
   @override
   Widget build(BuildContext context) {
     return DecoratedSliver(

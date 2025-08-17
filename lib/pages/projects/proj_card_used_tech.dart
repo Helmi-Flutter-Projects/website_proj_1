@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:website_proj_1/pages/display_response/responsive_var.dart';
 
 class ProjCardUsedTech extends StatelessWidget {
   final String usedTech;
@@ -12,7 +13,7 @@ class ProjCardUsedTech extends StatelessWidget {
           usedTech,
           style: TextStyle(
             color: const Color.fromARGB(255, 219, 219, 219),
-            fontSize: 36,
+            fontSize: (currentWidth < mobileWidth) ? header4 : header3,
             fontFamily: 'Inter',
             fontWeight: FontWeight.w600,
           ),

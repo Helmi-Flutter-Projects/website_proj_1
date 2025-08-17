@@ -26,7 +26,6 @@ class ExperienceCard extends StatelessWidget {
         children: [
           Container(
             width: double.infinity,
-            clipBehavior: Clip.antiAlias,
             decoration: ShapeDecoration(
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(24),

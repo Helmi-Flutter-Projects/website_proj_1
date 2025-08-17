@@ -25,7 +25,7 @@ class SectionTitle extends StatelessWidget {
                   ? header2
                   : header1
               : (currentWidth < mobileWidth)
-                  ? header5
+                  ? header3
                   : header2,
           fontFamily: 'Inter',
           fontWeight: FontWeight.w600,

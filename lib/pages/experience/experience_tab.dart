@@ -23,23 +23,21 @@ class _ExperienceTabState extends State<ExperienceTab> {
         width: double.infinity,
         padding: (currentWidth < mobileWidth) ? mobilePadding : destopPadding,
         decoration: baseBackground,
-        child: Flexible(
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            mainAxisAlignment: MainAxisAlignment.center,
-            crossAxisAlignment: CrossAxisAlignment.center,
-            spacing: 24,
-            children: [
-              SectionTitle(title: "Experience"),
-              for (var i = 0; i < expList.length; i++)
-                Padding(
-                  padding: (currentWidth < mobileWidth)
-                      ? mobileContentPadding
-                      : destopContentPadding,
-                  child: ExperienceCard(myExp: expList[i]),
-                ),
-            ],
-          ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          spacing: 24,
+          children: [
+            SectionTitle(title: "Experience"),
+            for (var i = 0; i < expList.length; i++)
+              Padding(
+                padding: (currentWidth < mobileWidth)
+                    ? mobileContentPadding
+                    : destopContentPadding,
+                child: ExperienceCard(myExp: expList[i]),
+              ),
+          ],
         ),
       ),
     );

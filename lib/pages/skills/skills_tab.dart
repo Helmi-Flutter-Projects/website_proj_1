@@ -14,6 +14,8 @@ class SkillsTab extends StatefulWidget {
 }
 
 class _SkillsTabState extends State<SkillsTab> {
+  final double subSectionPadding = 24.0;
+
   @override
   Widget build(BuildContext context) {
     return DecoratedSliver(
@@ -22,24 +24,36 @@ class _SkillsTabState extends State<SkillsTab> {
           padding: (currentWidth < mobileWidth) ? mobilePadding : destopPadding,
           sliver: MultiSliver(children: [
             SectionTitle(title: "Skills"),
-            SectionTitle(
-              title: "Programming Languages",
-              subSection: true,
+            Padding(
+              padding: EdgeInsets.only(left: subSectionPadding),
+              child: SectionTitle(
+                title: "Programming Languages",
+                subSection: true,
+              ),
             ),
             SkillsGrid(skillList: progLangList),
-            SectionTitle(
-              title: "Tools for Web Apps",
-              subSection: true,
+            Padding(
+              padding: EdgeInsets.only(left: subSectionPadding),
+              child: SectionTitle(
+                title: "Tools for Web Apps",
+                subSection: true,
+              ),
             ),
             SkillsGrid(skillList: webAppsList),
-            SectionTitle(
-              title: "Tools for Game Design",
-              subSection: true,
+            Padding(
+              padding: EdgeInsets.only(left: subSectionPadding),
+              child: SectionTitle(
+                title: "Tools for Game Design",
+                subSection: true,
+              ),
             ),
             SkillsGrid(skillList: gameDesList),
-            SectionTitle(
-              title: "Other Technologies",
-              subSection: true,
+            Padding(
+              padding: EdgeInsets.only(left: subSectionPadding),
+              child: SectionTitle(
+                title: "Other Technologies",
+                subSection: true,
+              ),
             ),
             SkillsGrid(skillList: otherSkillsList),
           ]),

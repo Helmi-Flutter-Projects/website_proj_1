@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:website_proj_1/custom_classes/constants.dart';
 import 'package:website_proj_1/pages/display_response/mobile_view.dart';
 import 'package:website_proj_1/pages/display_response/desktop_view.dart';
 import 'package:website_proj_1/pages/display_response/responsive_var.dart';

@@ -26,3 +26,12 @@ final double desktopSectionHeaderFontSize = 96;
 final double mobileSectionHeaderFontSize = 48;
 final double desktopSubSectionHeaderFontSize = 48;
 final double mobileSubSectionHeaderFontSize = 24;
+
+final double desktopExpHeader1FontSize = 48;
+final double mobileExpHeader1FontSize = 36;
+final double desktopExpHeader2FontSize = 32;
+final double mobileExpHeader2FontSize = 24;
+final double desktopExpHeader3FontSize = 32;
+final double mobileExpHeader3FontSize = 24;
+final double desktopExpDescFontSize = 32;
+final double mobileExpDescFontSize = 24;

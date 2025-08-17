@@ -3,7 +3,7 @@ import 'package:website_proj_1/custom_classes/cus_backgrounds.dart';
 import 'package:website_proj_1/pages/display_response/responsive_var.dart';
 import 'package:website_proj_1/pages/experience/exp_class.dart';
 import 'package:website_proj_1/custom_classes/section_title.dart';
-import 'package:website_proj_1/pages/experience/experience_card.dart';
+import 'package:website_proj_1/pages/experience/exp_card.dart';
 
 class ExperienceTab extends StatefulWidget {
   const ExperienceTab({super.key});
@@ -33,7 +33,6 @@ class _ExperienceTabState extends State<ExperienceTab> {
               SectionTitle(title: "Experience"),
               for (var i = 0; i < expList.length; i++)
                 Padding(
-                  // padding: contentPadding,
                   padding: (currentWidth < mobileWidth)
                       ? mobileContentPadding
                       : destopContentPadding,

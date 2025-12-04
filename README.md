@@ -1,21 +1,11 @@
 # website_proj_1
-The ultimate goal for this project is to create a portfolio website. Any projects I want to showcase to potential employers show be reachable from this app.
+The ultimate goal for this project is to create a portfolio website.
 
-My knowledge as of now comes from the tutorial Flutter gives you in Codelab.
-[Link Here](https://codelabs.developers.google.com/codelabs/flutter-codelab-first#8)
+# Some Resources
 
-After that, everything else implemented from my own research.
+[Tutorial for Starting](https://codelabs.developers.google.com/codelabs/flutter-codelab-first#8)
 
-# Resources
-
-[Lorem Picsum](https://picsum.photos/)
-
-[Example Pic]('https://picsum.photos/1920/1080')
-
-???
-[Wit.ai](https://wit.ai/)
-
-[Left off here](https://api.flutter.dev/flutter/painting/ImageProvider-class.html#:~:text=ImageProvider%20class%20abstract,e.g.%20the%20device%20pixel%20ratio.)
+[Lorem Picsum - For Random Test Pictures](https://picsum.photos/)
 
 [Flutter GridView.builder Video](https://www.youtube.com/watch?v=xfcKuJzFQWg&ab_channel=FlutterTeacher)
 
